@@ -1,0 +1,1 @@
+.component-index-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:24px}.component-index-grid .gai-card{display:flex;flex-direction:column;gap:16px}.component-index-grid .gai-button{margin-top:auto}
