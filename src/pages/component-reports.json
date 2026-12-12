@@ -1,0 +1,623 @@
+{
+  "body-in-white": {
+    "boundary": "Central body-shell scenario, excluding paint, trim and final vehicle assembly.",
+    "source": "BIW Environmental Assessment · §§2–9",
+    "metrics": [
+      [
+        "BIW mass",
+        "350 kg",
+        "Assumed central case"
+      ],
+      [
+        "Primary Al subtotal",
+        "1,162.7–1,180.2",
+        "kg CO₂e · partial material"
+      ],
+      [
+        "Secondary Al subtotal",
+        "819.7–823.2",
+        "kg CO₂e · partial material"
+      ]
+    ],
+    "inventories": [
+      [
+        "Material inventory",
+        [
+          [
+            "Steel",
+            315,
+            90
+          ],
+          [
+            "Aluminium",
+            17.5,
+            5
+          ],
+          [
+            "Other / unquantified",
+            17.5,
+            5
+          ]
+        ]
+      ]
+    ],
+    "interpretation": "Partial combined material + electricity-only subtotal: 1,302–1,598 kg CO₂e (primary Al); 959–1,241 (secondary Al). Excludes other stages.",
+    "workflow": [
+      [
+        "Blanking",
+        "Sheet / trim scrap"
+      ],
+      [
+        "Stamping & forming",
+        "Press energy and yield"
+      ],
+      [
+        "Welding",
+        "Joining energy"
+      ],
+      [
+        "Assembly",
+        "Unpainted shell"
+      ]
+    ],
+    "results": [
+      [
+        "Manufacturing energy",
+        "2–6 MJ/kg BIW",
+        "Assumed; 700–2,100 MJ at 350 kg."
+      ],
+      [
+        "Electricity-only emissions",
+        "139–418 kg CO₂",
+        "Scenario factor 0.716 kg CO₂/kWh; reference-year compatibility requires verification."
+      ],
+      [
+        "Water / wastewater",
+        "1,750 L / 875 L",
+        "Scenario assumptions; measured flows unavailable."
+      ],
+      [
+        "Steel trim scrap",
+        "56–135 kg",
+        "Estimated trim scrap, not final waste."
+      ]
+    ],
+    "evidence": [
+      [
+        "ASAL Annual Report FY 2025–26",
+        "BRSR pp. 142, 144–145"
+      ],
+      [
+        "Autoline Industries FY 2024–25",
+        "BRSR pp. 132–135"
+      ],
+      [
+        "AM/NS India HRC EPD; NITI aluminium roadmap",
+        "Team report §§3–4, 9"
+      ]
+    ],
+    "validation": "Measured shell composition, steel grades, press energy, production yield, product-specific water and effluent data, and reconciliation of ASAL reported GHG totals."
+  },
+  "axle-driveline": {
+    "boundary": "Separate functional units: one assumed 70 kg axle and one assumed 20 kg driveshaft.",
+    "source": "Axle and driveline research · Team Mechanix",
+    "metrics": [
+      [
+        "Axle mass",
+        "70 kg",
+        "Assumed"
+      ],
+      [
+        "Driveshaft mass",
+        "20 kg",
+        "Assumed"
+      ],
+      [
+        "Evidence",
+        "Screening",
+        "Separate functional units"
+      ]
+    ],
+    "inventories": [
+      [
+        "Axle material inventory",
+        [
+          [
+            "Steel",
+            56,
+            80
+          ],
+          [
+            "Aluminium",
+            5.6,
+            8
+          ],
+          [
+            "Brass",
+            0.21,
+            0.3
+          ],
+          [
+            "Other / unquantified",
+            8.19,
+            11.7
+          ]
+        ]
+      ],
+      [
+        "Driveshaft material inventory",
+        [
+          [
+            "Steel",
+            17,
+            85
+          ],
+          [
+            "Aluminium",
+            1,
+            5
+          ],
+          [
+            "Brass",
+            0.04,
+            0.2
+          ],
+          [
+            "Other / unquantified",
+            1.96,
+            9.8
+          ]
+        ]
+      ]
+    ],
+    "interpretation": "Axle and driveshaft are separate functional units. Corporate intensity estimates are not additive to either material calculation.",
+    "workflow": [
+      [
+        "Casting / forging",
+        "Metal input"
+      ],
+      [
+        "Machining",
+        "Energy and yield"
+      ],
+      [
+        "Heat treatment",
+        "Process energy"
+      ],
+      [
+        "Assembly",
+        "Axle or driveshaft"
+      ]
+    ],
+    "results": [
+      [
+        "AAL energy intensity",
+        "0.496 GJ/unit",
+        "Reported output unit is not defined at product level."
+      ],
+      [
+        "AAL water intensity",
+        "0.478 kL/unit",
+        "Corporate proxy only."
+      ],
+      [
+        "AAL waste intensity",
+        "0.041 MT/unit",
+        "Corporate proxy only."
+      ],
+      [
+        "Product manufacturing energy",
+        "Not quantified",
+        "Forging, machining, heat treatment and coating excluded from material subtotal."
+      ]
+    ],
+    "evidence": [
+      [
+        "Automotive Axles Ltd SES ESG Report 2025",
+        "pp. 5–6 · FY 2024–25"
+      ],
+      [
+        "Spicer India Sustainability Report FY 2016–17",
+        "pp. 38, 41–42"
+      ],
+      [
+        "AM/NS HRC EPD; NITI aluminium roadmap; copper alloy LCA",
+        "Team report §§3–4"
+      ]
+    ],
+    "validation": "AAL output-unit definition, measured composition, product-level process inventories and waste totals require reconciliation."
+  },
+  "transmission": {
+    "boundary": "One complete transmission assembly; mass is assumed rather than specified by an OEM.",
+    "source": "Transmission Environmental Assessment · §§2, 10",
+    "metrics": [
+      [
+        "Transmission mass",
+        "70 kg",
+        "Assumed"
+      ],
+      [
+        "Allocated GHG",
+        "163.8",
+        "kg CO₂e · corporate proxy"
+      ],
+      [
+        "Allocated energy",
+        "791 MJ",
+        "Corporate allocation"
+      ]
+    ],
+    "inventories": [
+      [
+        "Material inventory",
+        [
+          [
+            "Steel",
+            38,
+            54.3
+          ],
+          [
+            "Aluminium",
+            5,
+            7.1
+          ],
+          [
+            "Brass",
+            0.2,
+            0.3
+          ],
+          [
+            "Other / unquantified",
+            26.8,
+            38.3
+          ]
+        ]
+      ]
+    ],
+    "interpretation": "BGL corporate allocation is a separate estimate with inconsistent inferred denominators; it does not represent measured gearbox emissions.",
+    "workflow": [
+      [
+        "Metal stock",
+        "Steel / housing"
+      ],
+      [
+        "Gear machining",
+        "Cutting and forming"
+      ],
+      [
+        "Heat treatment",
+        "Energy / fuel"
+      ],
+      [
+        "Assembly",
+        "Complete transmission"
+      ]
+    ],
+    "results": [
+      [
+        "BGL allocated GHG",
+        "163.8 kg CO₂e",
+        "Separate corporate-intensity benchmark; excluded from material subtotal."
+      ],
+      [
+        "Allocated energy",
+        "791 MJ",
+        "70 kg × BGL 11.30 MJ/kg."
+      ],
+      [
+        "Allocated water",
+        "192.9 L",
+        "Approximate, inferred company output."
+      ],
+      [
+        "Allocated waste",
+        "7.02 kg",
+        "Approximate corporate allocation."
+      ]
+    ],
+    "evidence": [
+      [
+        "Bharat Gears Ltd ESG Report FY 2024–25",
+        "Team report §2.1"
+      ],
+      [
+        "AM/NS India HRC EPD; NITI aluminium roadmap",
+        "Team report §10.1–10.2"
+      ],
+      [
+        "NALCO annual environmental statement; copper alloy LCA",
+        "Team report §§9–10"
+      ]
+    ],
+    "validation": "Model-specific composition, gear-steel EPD, machining and heat-treatment energy, product allocation and effluent data are required. BGL energy and GHG intensity imply different denominators."
+  },
+  "chassis": {
+    "boundary": "Assumed finished steel mass for a welded chassis; complete measured inventory is unavailable.",
+    "source": "Chassis Environmental Assessment · Parts A–D",
+    "metrics": [
+      [
+        "Chassis mass",
+        "37 kg",
+        "Assumed steel"
+      ],
+      [
+        "Central scenario",
+        "107.70",
+        "kg CO₂e · partial"
+      ],
+      [
+        "Scenario range",
+        "68.18–171.60",
+        "kg CO₂e · not confidence bounds"
+      ]
+    ],
+    "inventories": [
+      [
+        "Material inventory",
+        [
+          [
+            "Assumed steel",
+            37,
+            100
+          ]
+        ]
+      ]
+    ],
+    "interpretation": "Low, central and high scenarios yield 68.18, 107.70 and 171.60 kg CO₂e. These are scenario estimates, not statistical confidence bounds.",
+    "workflow": [
+      [
+        "Steel input",
+        "Hot-rolled coil proxy"
+      ],
+      [
+        "Cut / form",
+        "Not quantified"
+      ],
+      [
+        "Welding",
+        "Electricity + gas"
+      ],
+      [
+        "Fabrication",
+        "Partial boundary"
+      ]
+    ],
+    "results": [
+      [
+        "Steel upstream",
+        "95.09 kg CO₂e",
+        "37 × 2.57 kg CO₂e/kg GWP-GHG."
+      ],
+      [
+        "Welding electricity",
+        "10.125 kg CO₂",
+        "15 kWh × 0.675 kg CO₂/kWh."
+      ],
+      [
+        "Shielding gas",
+        "2.484 kg CO₂",
+        "15 L/min × 90 min × 1.84 kg/m³ ÷ 1,000; assumed pure CO₂."
+      ],
+      [
+        "Upstream freshwater",
+        "279 L",
+        "Steel EPD net freshwater only; no measured fabrication water."
+      ]
+    ],
+    "evidence": [
+      [
+        "AM/NS India HRC EPD",
+        "Team report Part A1, A9"
+      ],
+      [
+        "CEA User Guide v22.0",
+        "FY 2025–26 Table S",
+        "grid-energy-cea-v22-avg:1"
+      ],
+      [
+        "Naik et al., IJRTE Vol. 8 Issue 5 (2020)",
+        "Team report Part A5"
+      ]
+    ],
+    "validation": "Measured steel composition, welding electricity, wire use, shielding-gas flow and composition, and process duration are required. Cutting, coating, transport and other components remain excluded."
+  },
+  "automotive-seats": {
+    "boundary": "One assumed seat assembly; available OEM disclosures do not establish a complete per-seat footprint.",
+    "source": "Automotive Seat Environmental Assessment · Parts A–C",
+    "metrics": [
+      [
+        "Seat mass",
+        "22.2 kg",
+        "Assumed"
+      ],
+      [
+        "Primary route",
+        "43.41–43.91",
+        "kg CO₂e · partial"
+      ],
+      [
+        "Secondary route",
+        "33.61–33.71",
+        "kg CO₂e · partial"
+      ]
+    ],
+    "inventories": [
+      [
+        "Material inventory",
+        [
+          [
+            "Steel",
+            12,
+            54.1
+          ],
+          [
+            "Aluminium",
+            0.5,
+            2.3
+          ],
+          [
+            "Copper",
+            0.2,
+            0.9
+          ],
+          [
+            "Rubber / unquantified",
+            0.5,
+            2.3
+          ],
+          [
+            "Mixed other / unquantified",
+            9,
+            40.5
+          ]
+        ]
+      ]
+    ],
+    "interpretation": "Steel net freshwater, aluminium plant freshwater and copper blue-water metrics are distinct indicators and cannot be simply summed.",
+    "workflow": [
+      [
+        "Material inputs",
+        "Metal material inputs"
+      ],
+      [
+        "Welding",
+        "Energy / shielding gas"
+      ],
+      [
+        "Foam and trim",
+        "Not quantified"
+      ],
+      [
+        "Final assembly",
+        "Mixed components"
+      ]
+    ],
+    "results": [
+      [
+        "Electricity",
+        "2.0 kWh/seat",
+        "Assumption; 1.35 kg CO₂ at 0.675 kg/kWh."
+      ],
+      [
+        "Shielding gas",
+        "0.50 kg CO₂",
+        "Assumed release; measurement unavailable."
+      ],
+      [
+        "Primary route combined",
+        "43.41–43.91 kg CO₂e",
+        "Incomplete material + assumed electricity and shielding gas."
+      ],
+      [
+        "Secondary route combined",
+        "33.61–33.71 kg CO₂e",
+        "Incomplete scenario; no full seat footprint."
+      ]
+    ],
+    "evidence": [
+      [
+        "Lear 2024 Sustainability Report",
+        "pp. 5, 27–28, 33"
+      ],
+      [
+        "TM Automotive Seating Systems FY 2024–25",
+        "pp. 35–37"
+      ],
+      [
+        "AM/NS HRC EPD; NITI aluminium roadmap; copper LCA",
+        "Team report Parts A–C"
+      ]
+    ],
+    "validation": "Measured seat composition, foam and elastomer factors, product-specific process energy, and compatible water indicators require validation."
+  },
+  "automotive-glass": {
+    "boundary": "1 m² × 4 mm thickness × assumed density 2,500 kg/m³. Excludes coatings, interlayers and further processing.",
+    "source": "Glass Pane Environmental Assessment · Parts A–C",
+    "metrics": [
+      [
+        "Pane mass",
+        "10 kg",
+        "Geometry scenario"
+      ],
+      [
+        "Allocated GHG",
+        "6.60",
+        "kg CO₂e · corporate proxy"
+      ],
+      [
+        "Allocated energy",
+        "97.38 MJ",
+        "Not all electricity"
+      ]
+    ],
+    "inventories": [
+      [
+        "Material inventory",
+        [
+          [
+            "Assumed flat glass",
+            10,
+            100
+          ]
+        ]
+      ]
+    ],
+    "interpretation": "6.60 kg CO₂e is a corporate operational allocation for the assumed pane, not cradle-to-gate product GWP.",
+    "workflow": [
+      [
+        "Batch inputs",
+        "Not quantified"
+      ],
+      [
+        "Melting / forming",
+        "AIS sector proxy"
+      ],
+      [
+        "Cutting",
+        "Yield not quantified"
+      ],
+      [
+        "Flat-glass pane",
+        "Further processing excluded"
+      ]
+    ],
+    "results": [
+      [
+        "GHG intensity",
+        "0.660 kg CO₂e/kg",
+        "AIS Scope 1+2 output intensity; × 10 kg = 6.60 kg."
+      ],
+      [
+        "Energy intensity",
+        "9.738 MJ/kg",
+        "× 10 kg = 97.38 MJ, not all electricity."
+      ],
+      [
+        "Water consumption",
+        "10.31 L/pane",
+        "1.031 L/kg × 10; corporate allocation."
+      ],
+      [
+        "Wastewater / waste",
+        "0.225 L / 0.525 kg",
+        "Derived corporate discharge / waste allocation, not pane scrap."
+      ]
+    ],
+    "evidence": [
+      [
+        "Asahi India Glass FY 2024–25 Annual Report",
+        "BRSR approx. pp. 99–103"
+      ],
+      [
+        "Minda Corporation FY 2024–25 BRSR",
+        "Team report Part A2"
+      ],
+      [
+        "AIS product EPD in consolidated dataset",
+        "Different unit and product boundary",
+        "mat-ais-gwp-area:1"
+      ]
+    ],
+    "validation": "Glass type, thickness, processing, lamination or tempering, energy and yield require product-specific data. Distinguish product GWP from corporate Scope 1+2 allocation."
+  }
+}
