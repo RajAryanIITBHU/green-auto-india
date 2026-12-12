@@ -11,6 +11,7 @@ assert.equal(input.length,1028,'Initial consolidated release must include every 
 assert.equal(new Set(input.map(r=>r.id)).size,input.length,'Duplicate input IDs');
 const display={battery:'Battery','freight-eol':'Freight & end-of-life','water-pm':'Water & particulate matter',vehicles:'Vehicles',materials:'Materials','grid-energy':'Grid & energy',manufacturing:'Manufacturing'};
 const allowed=new Set(['CC BY 4.0','CC BY 4.0 article and supplement','CC BY 4.0 dataset; source attribution Llamas-Orozco et al. 2023','CC BY article','CC BY 4.0 (Ember content footer; cite Ember).','CC BY 4.0 dataset']);
+const citedFacts={"grid-energy-cea-v22-avg":0.675,"grid-energy-cea-v21-avg":0.71,"grid-energy-cea-v20-avg":0.727};
 const unknown='Unspecified';
 const val=s=>typeof s==='string'&&s.trim()?s.trim():unknown;
 const rank=r=>/^[1-6]$/.test(String(r))?Number(r):null;
@@ -29,8 +30,10 @@ for(const r of input){
  assert.ok(['candidate','reference-only','blocked'].includes(r.admission),'No automatic approvals');
  assert.ok(['B','C','Ungraded'].includes(r.ai_proposed_grade),'Unexpected proposed grade');
  assert.ok(['available','withheld'].includes(r.valueStatus));
+ const citedFact=Object.hasOwn(citedFacts,r.id);
+ if(citedFact){assert.ok(r.verification_status==='primary_verified'&&r.locator&&r.unit==='kg CO2/kWh'&&r.admission==='candidate');r.value=citedFacts[r.id];r.valueStatus='available';r.method="Reported direct generation intensity, calculated ex post from generation and fuel data; t/MWh is numerically equivalent to kg/kWh.";r.uncertainty="No quantitative confidence interval reported; plant data and fuel assumptions affect precision.";}
  const visible=r.valueStatus==='available';
- if(visible){assert.ok(allowed.has(r.license)&&['primary_verified','derived_recomputed'].includes(r.verification_status)&&r.admission!=='blocked'&&Number.isFinite(r.value)&&r.locator,'Numeric publication gate');}
+ if(visible){assert.ok((citedFact||allowed.has(r.license))&&['primary_verified','derived_recomputed'].includes(r.verification_status)&&r.admission!=='blocked'&&Number.isFinite(r.value)&&r.locator,'Numeric publication gate');}
  else assert.equal(r.value,null,'Withheld values must not be present in source shards');
  const url=new URL(r.url);assert.ok(['http:','https:'].includes(url.protocol)&&!url.username&&!url.password,'Invalid source URL');
  const sourceKey=JSON.stringify([r.source_title,r.url]),sourceId=stable('source',sourceKey);
@@ -42,7 +45,7 @@ for(const r of input){
  const subjectId=stable('subject',r.workstream);
  if(!subjects.has(r.workstream))subjects.set(r.workstream,{kind:'subject',id:subjectId,label:display[r.workstream],parentId:null,subjectType:'workstream'});
  const revisionId=r.id+':1';
- data.catalog.push({id:r.id,revisionId,revision:1,name:val(r.name),workstream:display[r.workstream],rawWorkstream:r.workstream,category:val(r.category),value:r.value,valueStatus:r.valueStatus,unit:val(r.unit),indicator:val(r.indicator),sourceId,referencePeriod:reference(r),rawReferencePeriod:val(r.data_year),sourceLocator:r.locator||null,geographyIds:[geoId],subjectIds:[subjectId],dependencies:[],boundary:{stage:knownStages.has(r.module)?r.module:'other',description:val(r.boundary)},rawModule:r.module,provenance:val(r.provenance),recordOrigin:val(r.record_origin),method:visible?val(r.method):'Not included in this public metadata projection.',verificationStatus:r.verification_status,admission:r.admission,uncertainty:visible?val(r.uncertainty):'Not included in this public metadata projection.',licence:r.license,sourceAuthorityRank:rr,sourceAuthority:val(r.source_authority),assumptions:[],notes:[visible?'Numerical value published on the basis of the recorded open licence and verification status; not an approved calculation factor.':'Numerical value withheld pending rights or evidence review; not zero.']});
+ data.catalog.push({id:r.id,revisionId,revision:1,name:val(r.name),workstream:display[r.workstream],rawWorkstream:r.workstream,category:val(r.category),value:r.value,valueStatus:r.valueStatus,unit:val(r.unit),indicator:val(r.indicator),sourceId,referencePeriod:reference(r),rawReferencePeriod:val(r.data_year),sourceLocator:r.locator||null,geographyIds:[geoId],subjectIds:[subjectId],dependencies:[],boundary:{stage:knownStages.has(r.module)?r.module:'other',description:val(r.boundary)},rawModule:r.module,provenance:val(r.provenance),recordOrigin:val(r.record_origin),method:visible?val(r.method):'Not included in this public metadata projection.',verificationStatus:r.verification_status,admission:r.admission,uncertainty:visible?val(r.uncertainty):'Not included in this public metadata projection.',licence:r.license,sourceAuthorityRank:rr,sourceAuthority:val(r.source_authority),assumptions:[],notes:[visible?(citedFact?'Individually cited factual result from the original research catalogue; not an approved calculation factor.':'Numerical value published on the basis of the recorded open licence and verification status; not an approved calculation factor.'):'Numerical value withheld pending rights or evidence review; not zero.']});
  data.reviews.push({id:'review-'+revisionId,revisionId,proposedGrade:r.ai_proposed_grade==='Ungraded'?null:r.ai_proposed_grade,finalGrade:null,verificationStatus:r.verification_status,decision:'pending',reviewStatus:'pending_team_review',priority:r.review_priority||null,requiredCheck:r.ai_required_check||null,publicEvidenceNote:val(r.ai_grade_reason),reviewedAt:null});
 }
 data.sources=[...sources.values()];
