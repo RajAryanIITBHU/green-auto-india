@@ -13,7 +13,7 @@
 @media(max-width:1080px){.stage-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:850px){.cap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.content{gap:24px}.stage-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cap-grid{grid-template-columns:1fr}.footer-inner{align-items:flex-start;flex-direction:column}.hero .actions .button{width:100%}h2{font-size:24px}h3{font-size:18px}}
 
 /* Shared shell and research components */
-.gai-footer-shell{min-height:96px;gap:var(--gai-spacing-6)}
+
 /* Figma 11:4, 13:1338 and 18:2105 — direct navigation; no dropdowns. */
 .gai-nav-shell{display:flex;align-items:center;gap:var(--gai-spacing-6);height:72px}
 .gai-nav-brand{display:inline-flex;align-items:center;gap:var(--gai-spacing-2);height:40px;width:220px;flex-shrink:0;white-space:nowrap;font-size:var(--gai-label-m-size);line-height:var(--gai-label-m-line-height);font-weight:var(--gai-weight-semibold);color:var(--gai-color-text-link)}
@@ -27,3 +27,22 @@
 @media(min-width:1101px) and (max-width:1280px){.gai-nav-shell{gap:var(--gai-spacing-3)}.gai-nav-brand{width:auto}.gai-desktop-nav{gap:var(--gai-spacing-1)}.gai-nav-cta{width:170px}}
 @media(max-width:1100px){.gai-nav-shell{height:64px;padding-inline:var(--gai-spacing-4);gap:var(--gai-spacing-3)}.gai-nav-brand{width:auto;flex:1;min-width:0}.gai-desktop-nav,.gai-nav-cta{display:none}.gai-mobile-search{display:flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none}.gai-mobile-nav{height:60px;display:flex;gap:var(--gai-spacing-1);align-items:center;padding:var(--gai-spacing-1) var(--gai-spacing-4)}.gai-mobile-item{height:52px;display:flex;flex:1;min-width:0;flex-direction:column;justify-content:center;align-items:center;gap:var(--gai-spacing-1);padding:var(--gai-spacing-1);font-size:var(--gai-caption-size);line-height:var(--gai-caption-line-height);color:var(--gai-color-text-secondary)}}
 .gai-source-row{display:flex;align-items:center;gap:var(--gai-spacing-3);padding:var(--gai-spacing-4);min-height:100px;border:1px solid var(--border);background:var(--surface)}.gai-source-row>svg{flex:none}.gai-source-text{flex:1;min-width:0;display:grid;gap:var(--gai-spacing-1)}.gai-source-text p{overflow-wrap:anywhere}.gai-calculation{gap:var(--gai-spacing-2)}.gai-compact-card{padding:var(--gai-spacing-4)}.gai-chart-content{min-width:0;width:100%}.gai-preview .gai-demo-grid+.gai-card,.gai-preview .gai-card+.gai-demo-grid{margin-top:var(--gai-spacing-4)}
+
+/* Shared footer — Figma 11:128 (desktop), 13:1357 (mobile). */
+.gai-footer{background:var(--gai-color-bg-surface);border-top:1px solid var(--gai-color-border-default)}
+.gai-footer-shell{min-height:80px;display:flex;align-items:center;gap:var(--gai-spacing-6);padding-block:var(--gai-spacing-4)}
+.gai-footer-brand{display:flex;flex-direction:column;align-items:flex-start;gap:var(--gai-spacing-1);padding-block:2px;width:330px;flex-shrink:0;max-width:100%}
+.gai-footer-wordmark{display:inline-flex;align-items:center;gap:var(--gai-spacing-2);color:var(--gai-color-text-link);min-height:20px;text-decoration:none}
+.gai-footer-wordmark svg,.gai-footer-link svg{color:var(--gai-color-text-primary);flex-shrink:0}
+.gai-footer-brand p{margin:0;font-size:var(--gai-caption-size);line-height:var(--gai-caption-line-height)}
+.gai-footer-links{display:flex;align-items:center;min-width:0;gap:var(--gai-spacing-5);flex:1;justify-content:flex-end;min-height:40px}
+.gai-footer-link{display:inline-flex;align-items:center;gap:var(--gai-spacing-2);min-height:36px;color:var(--gai-color-text-secondary);font-size:var(--gai-body-s-size);line-height:var(--gai-body-s-line-height);white-space:nowrap}
+.gai-footer-link:hover,.gai-footer-wordmark:hover{color:var(--gai-color-text-link);text-decoration:underline;text-underline-offset:3px}
+.gai-footer-links-mobile{display:none}
+@media(max-width:700px){
+ .gai-footer-shell{min-height:124px;flex-direction:column;align-items:stretch;gap:var(--gai-spacing-3);padding:var(--gai-spacing-4)}
+ .gai-footer-brand{width:100%}
+ .gai-footer-links-desktop{display:none}
+ .gai-footer-links-mobile{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gai-spacing-3);min-height:36px;justify-content:start;flex:none}
+ .gai-footer-link{gap:6px}
+}

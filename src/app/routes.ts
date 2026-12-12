@@ -34,3 +34,15 @@ export function isMobileActive(pathname:string,item:typeof mobileNavigation[numb
   if(item.to==='/assessment')return matches(pathname,'/assessment')||matches(pathname,'/scenarios');
   return matches(pathname,item.to);
 }
+
+/** Footer destinations verified against Figma 11:128 and 13:1357. */
+export const desktopFooterNavigation=[
+ {label:'Methodology',to:'/methodology',icon:'resources'},
+ {label:'Data sources',to:'/datasets',icon:'database'},
+ {label:'Data quality',to:'/quality',icon:'quality'}
+] as const;
+export const mobileFooterNavigation=[
+ {label:'Home',to:'/',icon:'home'},
+ {label:'Data',to:'/datasets',icon:'database'},
+ {label:'Assess',to:'/assessment',icon:'calculator'}
+] as const;
