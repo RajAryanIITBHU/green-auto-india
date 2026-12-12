@@ -6,3 +6,5 @@ test('public release summaries select highest revision and preserve separate adm
 test('empty published catalogue stays empty',()=>{const s=summarizeCatalog([]);assert.equal(s.records,0);assert.equal(s.workstreams,0);assert.deepEqual(s.workstreamCounts,[]);assert.equal(Object.values(s.admission).reduce((n,v)=>n+v,0),0)});
 
 test('source and indicator counts deduplicate latest records',()=>{const s=summarizeCatalog([{id:'a',revision:1,workstream:'Grid',admission:'candidate',sourceId:'old',indicator:'old'},{id:'a',revision:2,workstream:'Grid',admission:'candidate',sourceId:'s',indicator:'CO2'},{id:'b',revision:1,workstream:'Grid',admission:'reference-only',sourceId:'s',indicator:'energy'}]);assert.equal(s.sources,1);assert.equal(s.indicators,2)});
+
+test('records without a source ID do not count as publications',()=>{const s=summarizeCatalog([{id:'a',revision:1,workstream:'Grid',admission:'candidate',sourceId:null,indicator:'CO2'}]);assert.equal(s.records,1);assert.equal(s.sources,0);assert.equal(s.indicators,1)});
