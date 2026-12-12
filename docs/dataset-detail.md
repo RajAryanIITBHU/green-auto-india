@@ -1,0 +1,1 @@
+# Dataset details\n\nFigma frames 11:375, 90:7447, 90:7706, 90:7965 and 90:8224. Canonical revision route /datasets/:id with tab query. Real release metadata and CSV/JSON export. Related records matched by recorded attributes; not a claim of full compatibility. The related-values plot is currently a numeric series list pending verified series definitions.\n

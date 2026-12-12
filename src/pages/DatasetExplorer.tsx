@@ -32,7 +32,7 @@ function csv(rows:Row[]){const safe=(v:unknown)=>{let s=String(v??'');if(/^[\s]*
 export default function DatasetExplorer(){
  const [params,setParams]=useSearchParams();
  const [rows,setRows]=useState<Row[]|null>(null),[error,setError]=useState(''),[attempt,retry]=useState(0);
- const [hidden,setHidden]=useState<Column[]>([]),[selected,setSelected]=useState<string[]>([]),[compare,setCompare]=useState(false);
+ const [hidden,setHidden]=useState<Column[]>([]),[selected,setSelected]=useState<string[]>(()=> (params.get('selected')??'').split(',').filter(Boolean)),[compare,setCompare]=useState(false);
  useEffect(()=>{let active=true;setRows(null);setError('');Promise.all([loadCatalog(),loadCollection('reviews'),loadCollection('geography'),loadCollection('sources')]).then(([c,r,g,s])=>{if(active)setRows(makeRows(c,r,g,s));}).catch(e=>{if(active)setError(String(e));});return()=>{active=false};},[attempt]);
  const loading=rows===null&&!error,all=rows??[];
  const admission=params.get('admission')??'all',tab=tabs.some(([v])=>v===admission)?admission:'all',query=params.get('q')??'',sort=params.get('sort')??'latest';
