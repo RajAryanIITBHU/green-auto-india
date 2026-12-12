@@ -1,0 +1,2 @@
+# Assessment Studio
+Figma 11:682 and 108:8187–10477. Quick BEV screening uses directGenerationCo2 and compatible CEA candidate records from the release. Detailed steps collect scenario activity but no full lifecycle calculation is claimed because approved factors are absent. Inputs are session-local React state; no persistent saving. Screening result remains within assessment until full Results workspace is implemented. Previous benchmark Tabs content type corrected. Visual verification pending.
