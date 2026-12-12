@@ -3,11 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.13.0" },
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
     "dev": "npm run data:build && vite",
     "data:build": "node scripts/build-data.mjs",
-    "data:check": "node scripts/check-data.mjs",
+    "data:check": "node scripts/check-data.mjs && node --experimental-strip-types scripts/check-contracts.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --test tests/*.test.ts tests/*.test.mjs",
     "build": "npm run data:build && npm run data:check && npm run typecheck && vite build",
@@ -21,7 +23,11 @@
     "react-dom": "^19.1.1",
     "react-router-dom": "^7.9.4",
     "zod": "^4.1.12",
-    "zustand": "^5.0.8"
+    "zustand": "^5.0.8",
+    "@fontsource/ibm-plex-sans": "^5.1.0",
+    "@fontsource/ibm-plex-mono": "^5.1.0",
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.3.1"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.1.14",

@@ -1,0 +1,13 @@
+.gai-display-xl { font-family: var(--gai-font-sans); font-size: var(--gai-display-xl-size); line-height: var(--gai-display-xl-line-height); font-weight: var(--gai-weight-light);  }
+.gai-display-l { font-family: var(--gai-font-sans); font-size: var(--gai-display-l-size); line-height: var(--gai-display-l-line-height); font-weight: var(--gai-weight-light);  }
+.gai-h1 { font-family: var(--gai-font-sans); font-size: var(--gai-heading-h1-size); line-height: var(--gai-heading-h1-line-height); font-weight: var(--gai-weight-regular);  }
+.gai-h2 { font-family: var(--gai-font-sans); font-size: var(--gai-heading-h2-size); line-height: var(--gai-heading-h2-line-height); font-weight: var(--gai-weight-regular);  }
+.gai-h3 { font-family: var(--gai-font-sans); font-size: var(--gai-heading-h3-size); line-height: var(--gai-heading-h3-line-height); font-weight: var(--gai-weight-regular);  }
+.gai-h4 { font-family: var(--gai-font-sans); font-size: var(--gai-heading-h4-size); line-height: var(--gai-heading-h4-line-height); font-weight: var(--gai-weight-semibold);  }
+.gai-body-l { font-family: var(--gai-font-sans); font-size: var(--gai-body-l-size); line-height: var(--gai-body-l-line-height); font-weight: var(--gai-weight-regular);  }
+.gai-body-m { font-family: var(--gai-font-sans); font-size: var(--gai-body-m-size); line-height: var(--gai-body-m-line-height); font-weight: var(--gai-weight-regular);  }
+.gai-body-s { font-family: var(--gai-font-sans); font-size: var(--gai-body-s-size); line-height: var(--gai-body-s-line-height); font-weight: var(--gai-weight-regular);  }
+.gai-label { font-family: var(--gai-font-sans); font-size: var(--gai-label-m-size); line-height: var(--gai-label-m-line-height); font-weight: var(--gai-weight-semibold);  }
+.gai-caption { font-family: var(--gai-font-sans); font-size: var(--gai-caption-size); line-height: var(--gai-caption-line-height); font-weight: var(--gai-weight-regular);  }
+.gai-metric { font-family: var(--gai-font-mono); font-size: var(--gai-data-metric-size); line-height: var(--gai-data-metric-line-height); font-weight: var(--gai-weight-medium); font-variant-numeric: tabular-nums; }
+.gai-data-cell { font-family: var(--gai-font-mono); font-size: var(--gai-data-cell-size); line-height: var(--gai-data-cell-line-height); font-weight: var(--gai-weight-regular); font-variant-numeric: tabular-nums; }
