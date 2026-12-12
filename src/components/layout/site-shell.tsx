@@ -1,8 +1,24 @@
-import {useState,type ReactNode} from 'react';
-import {Link,NavLink,useLocation} from 'react-router-dom';
-import {Leaf,ChevronDown,Menu,X,Database,Calculator,GitCompare,ChartNoAxesCombined,BookOpen} from 'lucide-react';
-import {groups} from '@/app/routes';
-import {IconButton} from '@/components/ui/button';
-const groupIcons=[Database,Calculator,GitCompare,ChartNoAxesCombined,BookOpen];
-export function GlobalNavigationShell(){const [menu,setMenu]=useState(false);const location=useLocation();return <header className="header"><div className="shell nav gai-nav-shell"><Link className="brand" to="/" onClick={()=>setMenu(false)}><Leaf size={23} aria-hidden="true"/> GREEN AUTO INDIA</Link><IconButton className="mobile-toggle" label={menu?'Close navigation':'Open navigation'} aria-expanded={menu} aria-controls="main-navigation" onClick={()=>setMenu(!menu)}>{menu?<X/>:<Menu/>}</IconButton><nav id="main-navigation" aria-label="Main navigation" className={menu?'navlinks open':'navlinks'}>{groups.map((group,i)=>{const Icon=groupIcons[i]??BookOpen;const active=group.items.some(([path])=>location.pathname===path||location.pathname.startsWith(path+'/'));return <details key={group.label} className="navgroup"><summary className={'gai-nav-item'+(active?' selected':'')}><Icon size={16} aria-hidden="true"/>{group.label}<ChevronDown size={14} aria-hidden="true"/></summary><div className="dropdown">{group.items.map(([path,label])=><NavLink key={path} to={path} onClick={e=>{setMenu(false);e.currentTarget.closest('details')?.removeAttribute('open')}}>{label}</NavLink>)}</div></details>})}</nav></div></header>}
+import type {ReactNode} from 'react';
+import {Link,useLocation} from 'react-router-dom';
+import {Leaf,Home,Database,Calculator,GitCompare,ChartNoAxesCombined,BookOpen,Search} from 'lucide-react';
+import {primaryNavigation,mobileNavigation,isPrimaryActive,isMobileActive} from '@/app/routes';
+import {Button} from '@/components/ui/button';
+
+const icons={home:Home,database:Database,calculator:Calculator,compare:GitCompare,insights:ChartNoAxesCombined,resources:BookOpen};
+export function GlobalNavigationShell(){
+ const {pathname}=useLocation();
+ return <header className="header">
+  <div className="shell gai-nav-shell">
+   <Link className="gai-nav-brand" to="/"><Leaf size={24} aria-hidden="true"/> GREEN AUTO INDIA</Link>
+   <nav aria-label="Main navigation" className="gai-desktop-nav">
+    {primaryNavigation.map(item=>{const Icon=icons[item.icon];const active=isPrimaryActive(pathname,item);return <Link key={item.to} to={item.to} className="gai-nav-item" data-active={active} aria-current={pathname===item.to?'page':active?'location':undefined}><Icon size={16} aria-hidden="true"/><span>{item.label}</span></Link>})}
+   </nav>
+   <Button asChild className="gai-nav-cta"><Link to="/assessment">Start assessment</Link></Button>
+   <Link className="gai-mobile-search" to="/datasets" aria-label="Search datasets"><Search size={22} aria-hidden="true"/></Link>
+  </div>
+  <nav className="shell gai-mobile-nav" aria-label="Mobile section navigation">
+   {mobileNavigation.map(item=>{const Icon=icons[item.icon];const active=isMobileActive(pathname,item);return <Link key={item.to} to={item.to} className="gai-mobile-item" data-active={active} aria-current={pathname===item.to?'page':active?'location':undefined}><Icon size={18} aria-hidden="true"/><span>{item.label}</span></Link>})}
+  </nav>
+ </header>
+}
 export function FooterShell({metadata}:{metadata?:ReactNode}){return <footer className="footer"><div className="shell footer-inner gai-footer-shell"><div><Link className="brand" to="/"><Leaf size={22} aria-hidden="true"/> GREEN AUTO INDIA</Link><p>Developed by Team Mechanix · IIT (BHU)</p></div><nav aria-label="Footer navigation"><Link to="/methodology">Methodology</Link><Link to="/datasets">Data sources</Link><Link to="/quality">Data quality</Link></nav>{metadata}</div></footer>}
