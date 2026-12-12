@@ -13,9 +13,10 @@ test('public release deterministic, complete and hash-verified',()=>{
  const catalog=load('catalog'),reviews=load('reviews'),factors=load('factors'),sources=load('sources');
  assert.equal(catalog.length,1028);assert.equal(new Set(catalog.map(r=>r.id)).size,1028);
  assert.equal(reviews.length,1028);assert.equal(sources.length,86);
- assert.equal(catalog.filter(r=>r.valueStatus==='available').length,134);assert.equal(catalog.filter(r=>r.valueStatus==='withheld'&&r.value===null).length,894);
+ assert.equal(catalog.filter(r=>r.valueStatus==='available').length,137);assert.equal(catalog.filter(r=>r.valueStatus==='withheld'&&r.value===null).length,891);
  assert.equal(catalog.filter(r=>r.admission==='candidate').length,333);assert.equal(catalog.filter(r=>r.admission==='reference-only').length,679);assert.equal(catalog.filter(r=>r.admission==='blocked').length,16);
  assert.equal(reviews.filter(r=>r.proposedGrade==='B').length,528);assert.equal(reviews.filter(r=>r.proposedGrade==='C').length,44);assert.equal(reviews.filter(r=>r.proposedGrade===null).length,456);assert.ok(reviews.every(r=>r.finalGrade===null));
  assert.equal(factors.length,0);
+ assert.equal(catalog.find(r=>r.id==='grid-energy-cea-v22-avg').value,0.675);
  assert.ok(catalog.every(r=>!Object.hasOwn(r,'verification_reviewers')&&!Object.hasOwn(r,'reviewer_name')));
 });

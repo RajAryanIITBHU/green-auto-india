@@ -1,0 +1,2 @@
+# India vs Global
+Figma 11:505 and 127:11350, 127:11629, 127:11908, 127:12187. All five tabs use current catalogue evidence. Electricity comparison matches source, unit, indicator, year, boundary and method. Unavailable values remain withheld. Material and process tables are evidence listings rather than percentage comparisons. Proxy activity is editable. CI release count updated for previously restored three CEA values. Visual verification pending.
