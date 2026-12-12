@@ -40,7 +40,8 @@ export function validateRelease(input:unknown):ReleaseData{
   ref(source,v.sourceId,'factor source');refs(records,v.researchRevisionIds,'factor lineage');ref(geos,v.geography,'factor geography');ref(scenarios,v.scenarioId,'factor scenario');ref(unitIds,v.numeratorUnit,'factor numerator');ref(unitIds,v.denominatorUnit,'factor denominator');ref(indicatorIds,v.indicator,'factor indicator');
   const src=sourceMap.get(v.sourceId),ind=indicators.get(v.indicator);
   if(src?.reuseStatus!=='approved')errors.push('factor source reuse not approved: '+v.versionId);
-  if(src&&v.priorityRank<src.authorityRank)errors.push('priority exceeds authority: '+v.versionId);
+  if(src?.authorityRank===null)errors.push('factor source authority unclassified: '+v.versionId);
+  if(src&&src.authorityRank!==null&&v.priorityRank<src.authorityRank)errors.push('priority exceeds authority: '+v.versionId);
   if(v.grade==='A'&&src?.authorityRank!==1)errors.push('grade A requires rank 1 source: '+v.versionId);
   if(v.researchRevisionIds.length===0)errors.push('factor needs research lineage: '+v.versionId);
   if(v.researchRevisionIds.some(k=>recordMap.get(k)?.admission==='blocked'))errors.push('factor uses blocked research: '+v.versionId);

@@ -14,7 +14,7 @@ const stage=z.enum(['A1','A2','A3','A1-A3','A4','A5','B1','B2','B3','B4','B5','B
 const json=z.json();
 const notes=z.array(text);
 const url=z.url({protocol:/^https?$/}).refine(v=>{const u=new URL(v);return !u.username&&!u.password;},'Credentials forbidden in source URLs');
-const period=z.strictObject({basis:z.enum(['calendar_year','fiscal_year_start','model_year','scenario_year','period_start','unknown']),year:year.nullable(),endYear:year.nullable()}).superRefine((v,c)=>{
+const period=z.strictObject({basis:z.enum(['calendar_year','fiscal_year_start','model_year','scenario_year','period_start','year_unspecified','unknown']),year:year.nullable(),endYear:year.nullable()}).superRefine((v,c)=>{
   if(v.basis==='unknown'?(v.year!==null||v.endYear!==null):v.year===null)c.addIssue({code:'custom',message:'Year must agree with basis'});
   if(v.basis==='period_start'?(v.endYear===null||v.year===null||v.endYear<v.year):v.endYear!==null)c.addIssue({code:'custom',message:'Only ordered multiyear periods carry endYear'});
 });
@@ -36,10 +36,10 @@ export const manifestSchema=z.strictObject({schemaVersion:z.literal('1.0.0'),rel
  const expected=collectionNames.map(n=>n+'.json');
  if(Object.keys(v.files).length!==expected.length||expected.some(n=>!Object.hasOwn(v.files,n)))c.addIssue({code:'custom',path:['files'],message:'Manifest must list exactly ten canonical collections'});
 });
-export const sourceSchema=z.strictObject({id,title:text,publisher:text,version:text,url,publicationYear:year.nullable(),publicationDate:z.iso.date().nullable(),authorityRank:z.number().int().min(1).max(6),reuseStatus:z.enum(['approved','restricted','unknown']),reuseNote:text}).superRefine((v,c)=>{
+export const sourceSchema=z.strictObject({id,title:text,publisher:text,version:text,url,publicationYear:year.nullable(),publicationDate:z.iso.date().nullable(),authorityRank:z.number().int().min(1).max(6).nullable(),reuseStatus:z.enum(['approved','restricted','unknown']),reuseNote:text}).superRefine((v,c)=>{
  if(v.publicationDate&&Number(v.publicationDate.slice(0,4))!==v.publicationYear)c.addIssue({code:'custom',message:'Source publication date/year mismatch'});
 });
-export const researchRecordSchema=z.strictObject({id,revisionId:id,revision:z.number().int().positive(),name:text,workstream:text,category:text,value:number.nullable(),unit:text,indicator:text,sourceId:id.nullable(),referencePeriod:period,sourceLocator:text.nullable(),geographyIds:ids,subjectIds:ids,dependencies:ids,boundary,provenance:text,recordOrigin:text,method:text,verificationStatus:verification,admission,uncertainty:text,licence:text,assumptions:notes,notes:notes});
+export const researchRecordSchema=z.strictObject({id,revisionId:id,revision:z.number().int().positive(),name:text,workstream:text,category:text,value:number.nullable(),unit:text,indicator:text,sourceId:id.nullable(),referencePeriod:period,sourceLocator:text.nullable(),geographyIds:ids,subjectIds:ids,dependencies:ids,boundary,provenance:text,recordOrigin:text,method:text,verificationStatus:verification,admission,uncertainty:text,licence:text,assumptions:notes,notes:notes,rawReferencePeriod:text.optional(),rawModule:z.string().optional(),rawWorkstream:text.optional(),sourceAuthorityRank:z.number().int().min(1).max(6).nullable().optional(),sourceAuthority:text.optional(),valueStatus:z.enum(['available','withheld','missing']).optional()}).superRefine((v,c)=>{if(v.valueStatus&&((v.valueStatus==='available')!==(v.value!==null)))c.addIssue({code:'custom',message:'Value visibility must agree with numeric value'});});
 export const reviewSchema=z.strictObject({id,revisionId:id,proposedGrade:grade.nullable(),finalGrade:grade.nullable(),verificationStatus:verification,decision:z.enum(['pending','accepted','rejected']),reviewStatus:z.enum(['pending_team_review','reviewed']),priority:text.nullable(),requiredCheck:text.nullable(),publicEvidenceNote:text,reviewedAt:z.iso.date().nullable()}).superRefine((v,c)=>{
  if(v.finalGrade!==null&&(v.reviewStatus!=='reviewed'||v.decision!=='accepted'||v.reviewedAt===null))c.addIssue({code:'custom',message:'Final grade needs an accepted dated team review'});
 });
