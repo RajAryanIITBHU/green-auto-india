@@ -6,3 +6,5 @@
 - Keep scientific calculation modules pure and independent of React. Use explicit assumptions and provenance in receipts. Never promote candidate evidence silently.
 - Prefer local computation, route-based lazy loading and generated summaries. Introduce workers or caching complexity only when profiling supports it.
 - Run tests and build before publishing. Report actual failures and pending checks. Independent fixtures should test expected numerical results.
+
+- Loading states are code-only unless explicitly requested in Figma. Use shared SkeletonBlock, MetricSkeleton, TableSkeleton, DetailSkeleton and route-specific fallbacks. Reserve final grid, row, chart and text dimensions; keep header/footer and static content mounted. Never show fabricated data or a spinner-only page while loading. Do not add artificial delays; honor reduced motion and keep errors/empty states distinct. Verify layout shift with throttled browser screenshots or CLS instrumentation before claiming stability.

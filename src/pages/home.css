@@ -94,3 +94,6 @@
  .home-evidence{flex-direction:column;min-height:214px;padding:var(--gai-spacing-4);gap:var(--gai-spacing-3)}
  .home-evidence .gai-h3{font-size:var(--gai-heading-h4-size);line-height:var(--gai-heading-h4-line-height)}
 }
+
+/* Keep async regions the same size in loading, empty and ready states. */
+.home-stats>div[aria-busy=true],.home-stats>div[aria-busy=true]>.gai-loading-content{height:100%}.home-stats .gai-metric-skeleton{height:100%}.home-inventory-note{min-height:32px}.home-database .gai-section-heading>div{min-height:64px}.gai-distribution-card{min-height:332px}.gai-chart-description{min-height:40px;display:grid;gap:4px}.home-database .gai-workstream-chart li{min-height:20px}.home-database .gai-admission-legend li{min-height:20px}@media(max-width:700px){.home-stat .gai-skeleton-block:nth-child(2){height:var(--gai-heading-h1-line-height)!important}.home-database .gai-section-heading>div{min-height:72px}.gai-distribution-card{min-height:300px}.home-inventory-note{min-height:48px}}
