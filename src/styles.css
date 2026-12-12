@@ -46,3 +46,10 @@
  .gai-footer-links-mobile{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gai-spacing-3);min-height:36px;justify-content:start;flex:none}
  .gai-footer-link{gap:6px}
 }
+
+/* Keep navigation in normal document flow while pinning it during scrolling. */
+.gai-sticky-navigation{position:sticky;top:0;z-index:50;flex-shrink:0;background:var(--gai-color-bg-surface)}
+html{scroll-padding-top:var(--gai-sticky-offset,140px)}
+html:has(.obs-section-nav){--gai-sticky-offset:144px}
+.skip:focus{z-index:60}
+@media(max-width:1100px){html{--gai-sticky-offset:140px}html:has(.obs-section-nav){--gai-sticky-offset:192px}}
