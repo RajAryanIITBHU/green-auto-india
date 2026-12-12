@@ -1,0 +1,2 @@
+# Data Quality & Transparency
+Figma 11:1865, 164:13986, 164:14252, 164:14518. All grade, workstream, admission, review priority and source verification counts are calculated from the public JSON. Reported aluminium ranges use the source endpoints. Review register is read-only, no final grades invented. Source count reflects canonical publications, not Figma source batches. Visual verification pending.
