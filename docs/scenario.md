@@ -1,0 +1,2 @@
+# Scenario simulator
+Figma 11:1112 and linked five tab/configuration frames. Operational scenarios use the shared direct generation engine and saved assessment snapshots. Historical factors read catalogue. Material route reduction is explicitly Figma screening arithmetic, manufacturing intervention reports only electricity CO2. Recovery inputs do not invent credits. Contribution panel uses a table rather than waterfall. Visual checks pending.
