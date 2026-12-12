@@ -1,0 +1,1 @@
+# Dataset Explorer\n\nFigma screen 11:289. Canonical /datasets route; admission, q, workstream, geo, year, indicator, grade, provenance, boundary, review, sort and page are query parameters. Twenty latest-revision records per page. Export is filtered CSV; comparison is metadata only. No values are fabricated.\n
