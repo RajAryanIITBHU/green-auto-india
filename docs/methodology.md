@@ -1,0 +1,2 @@
+# Methodology
+Figma 50:4229. Historical 36-leaf audit reproduced as historical baseline, not current catalogue grades. Worked examples use current catalogue factors and the direct generation engine. Validation register refers to the actual current repository regression fixture rather than asserting the legacy benchmark has been implemented. Full lifecycle calculation remains conditional on compatible complete inventory. Visual verification pending.
