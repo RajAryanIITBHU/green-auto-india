@@ -18,3 +18,5 @@
 .gai-filter-dropdown select:disabled{cursor:not-allowed;opacity:1;color:var(--foreground);-webkit-text-fill-color:var(--foreground)}
 .gai-filter-dropdown:not([aria-busy=true]):has(select:disabled){opacity:.65}
 @media(max-width:700px){.gai-filter-dropdown{flex:1 1 45%;width:auto}}
+
+.gai-resource-breadcrumb .gai-breadcrumb{min-height:16px;font-size:var(--gai-caption-size);line-height:var(--gai-caption-line-height)}
