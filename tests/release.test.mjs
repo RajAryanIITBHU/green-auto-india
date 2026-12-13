@@ -11,11 +11,11 @@ test('public release deterministic, complete and hash-verified',()=>{
  const m=JSON.parse(first);assert.equal(m.status,'published');
  const load=n=>JSON.parse(readFileSync('public/data/releases/'+m.releaseId+'/'+n+'.json','utf8'));
  const catalog=load('catalog'),reviews=load('reviews'),factors=load('factors'),sources=load('sources');
- assert.equal(catalog.length,1028);assert.equal(new Set(catalog.map(r=>r.id)).size,1028);
- assert.equal(reviews.length,1028);assert.equal(sources.length,86);
- assert.equal(catalog.filter(r=>r.valueStatus==='available').length,1028);assert.equal(catalog.filter(r=>r.valueStatus==='withheld'&&r.value===null).length,0);
- assert.equal(catalog.filter(r=>r.admission==='candidate').length,333);assert.equal(catalog.filter(r=>r.admission==='reference-only').length,679);assert.equal(catalog.filter(r=>r.admission==='blocked').length,16);
- assert.equal(reviews.filter(r=>r.proposedGrade==='B').length,528);assert.equal(reviews.filter(r=>r.proposedGrade==='C').length,44);assert.equal(reviews.filter(r=>r.proposedGrade===null).length,456);assert.ok(reviews.every(r=>r.finalGrade===null));
+ assert.equal(catalog.length,1031);assert.equal(new Set(catalog.map(r=>r.id)).size,1031);
+ assert.equal(reviews.length,1031);assert.equal(sources.length,86);
+ assert.equal(catalog.filter(r=>r.valueStatus==='available').length,1031);assert.equal(catalog.filter(r=>r.valueStatus==='withheld'&&r.value===null).length,0);
+ assert.equal(catalog.filter(r=>r.admission==='candidate').length,291);assert.equal(catalog.filter(r=>r.admission==='reference-only').length,724);assert.equal(catalog.filter(r=>r.admission==='blocked').length,16);
+ for(const [grade,n] of Object.entries({A:19,B:201,C:661,D:150}))assert.equal(reviews.filter(r=>r.proposedGrade===grade).length,n);assert.equal(reviews.filter(r=>r.proposedGrade===null).length,0);const byRevision=new Map(reviews.map(r=>[r.revisionId,r]));assert.equal(catalog.filter(r=>byRevision.get(r.revisionId)?.proposedGrade==='D'&&r.admission==='reference-only').length,134);assert.equal(catalog.filter(r=>byRevision.get(r.revisionId)?.proposedGrade==='D'&&r.admission==='blocked').length,16);assert.ok(catalog.every(r=>byRevision.get(r.revisionId)?.proposedGrade!=='D'||['reference-only','blocked'].includes(r.admission)));assert.ok(reviews.every(r=>r.finalGrade===null));
  assert.ok(catalog.every(r=>Number.isFinite(r.value)));
  assert.equal(factors.length,0);
  assert.equal(catalog.find(r=>r.id==='grid-energy-cea-v22-avg').value,0.675);
