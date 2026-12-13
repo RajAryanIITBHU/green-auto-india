@@ -8,7 +8,7 @@ const inputDir=new URL('../data/research-public/',import.meta.url);
 const shards=(await readdir(inputDir)).filter(n=>/^part-\d+\.json$/.test(n)).sort();
 const originalValues=JSON.parse(await readFile(new URL('../data/original-values.json',import.meta.url),'utf8'));
 assert.equal(shards.length,originalValues.length);
-const input=(await Promise.all(shards.map(async (n,i)=>{
+const originalInput=(await Promise.all(shards.map(async (n,i)=>{
  const rows=JSON.parse(await readFile(new URL(n,inputDir),'utf8'));
  const restored=originalValues[i];
  assert.equal(rows.length,restored.values.length,'Numerical snapshot length mismatch: '+n);
@@ -20,7 +20,11 @@ const input=(await Promise.all(shards.map(async (n,i)=>{
  return {...r,value,valueStatus:'available'};
  });
 }))).flat();
-assert.equal(input.length,1028,'Initial consolidated release must include every source record');
+assert.equal(originalInput.length,1028,'Initial consolidated release must include every source record');
+const supplement=JSON.parse(await readFile(new URL('../data/teri-creta-diesel-supplement.json',import.meta.url),'utf8'));
+assert.equal(supplement.length,3);
+assert.ok(supplement.every(r=>r.admission==='reference-only'&&r.valueStatus==='available'&&Number.isFinite(r.value)));
+const input=[...originalInput,...supplement];
 assert.equal(new Set(input.map(r=>r.id)).size,input.length,'Duplicate input IDs');
 const display={battery:'Battery','freight-eol':'Freight & end-of-life','water-pm':'Water & particulate matter',vehicles:'Vehicles',materials:'Materials','grid-energy':'Grid & energy',manufacturing:'Manufacturing'};
 const unknown='Unspecified';
