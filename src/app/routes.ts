@@ -27,6 +27,7 @@ export const mobileNavigation = [
 const matches=(pathname:string,to:string)=>pathname===to||(to!=='/'&&pathname.startsWith(to+'/'));
 export function isPrimaryActive(pathname:string,item:typeof primaryNavigation[number]):boolean {
   if(!('group' in item))return pathname==='/';
+  if(pathname==='/results')return item.group==='Assess';
   return groups.find(g=>g.label===item.group)?.items.some(([to])=>matches(pathname,to))??false;
 }
 export function isMobileActive(pathname:string,item:typeof mobileNavigation[number]):boolean {
