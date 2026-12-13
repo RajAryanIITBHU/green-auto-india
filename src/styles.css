@@ -53,3 +53,5 @@ html{scroll-padding-top:var(--gai-sticky-offset,140px)}
 html:has(.obs-section-nav){--gai-sticky-offset:144px}
 .skip:focus{z-index:60}
 @media(max-width:1100px){html{--gai-sticky-offset:140px}html:has(.obs-section-nav){--gai-sticky-offset:192px}}
+
+.impact-profile-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:12px;margin:12px 0}
