@@ -1,7 +1,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {snapshot,filterObservations,emptyFilters,summarize,exportObservations,type Observation} from '../src/analytics/observatory.ts';
+import {snapshot,filterObservations,observationFacet,emptyFilters,summarize,exportObservations,type Observation} from '../src/analytics/observatory.ts';
 test('snapshot proposed grade rows reconcile with total and grade figures',()=>{const totals=[0,0,0,0,0];for(const row of snapshot.gradeMatrix)row.counts.forEach((n,i)=>totals[i]+=n);assert.deepEqual(totals,[0,528,44,0,456]);assert.equal(totals.reduce((a,b)=>a+b,0),1028);assert.equal(snapshot.admissionMatrix.flatMap(r=>r.counts).reduce((a,b)=>a+b,0),1028)});
 const row:Observation={id:'r1',revisionId:'r1:1',name:'=demo',workstream:'Materials',geo:'India',year:2025,singleYear:true,grade:'B',finalGrade:null,admission:'candidate',indicator:'GWP100',module:'A1',provenance:'Modeled',verification:'Primary verified',authority:'Authority rank 1'};
 test('filters and proposed-grade counts use actual matching rows only',()=>{const rows=[row,{...row,id:'r2',revisionId:'r2:1',grade:'Ungraded',year:null,singleYear:false}];const selected=filterObservations(rows,{...emptyFilters,year:'2025',grade:'B'});assert.equal(selected.length,1);const s=summarize(selected);assert.equal(s.proposedB,1);assert.equal(s.final,0);assert.equal(s.candidateB,1);assert.equal(s.total,1);assert.equal(summarize([]).total,0)});
 test('CSV protects spreadsheet formulas',()=>assert.ok(exportObservations([row]).includes('"\'=demo"')));
+
+test('observatory facets use other active filters and count compatible choices',()=>{const rows=[row,{...row,id:'r2',geo:'China',grade:'C',admission:'reference-only'},{...row,id:'r3',grade:'D',admission:'reference-only',year:null}];const f=observationFacet(rows,{...emptyFilters,geo:'India'},'grade');assert.deepEqual(f.options,['B','D']);assert.equal(f.counts.get('D'),1);assert.deepEqual(observationFacet(rows,{...emptyFilters,grade:'D'},'year').options,['unknown']);assert.deepEqual(observationFacet(rows,{...emptyFilters,grade:'D'},'admission').options,['reference-only']);});

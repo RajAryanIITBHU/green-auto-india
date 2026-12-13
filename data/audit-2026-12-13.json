@@ -427,13 +427,13 @@
     {
       "id": "fe-gwp-r1234yf",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "fe-gwp-r134a",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
@@ -709,13 +709,13 @@
     {
       "id": "fe-parl-rail",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "fe-parl-road",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
@@ -823,13 +823,13 @@
     {
       "id": "fe-rail-india-wtw",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "fe-rail-us-wtw",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -877,13 +877,13 @@
     {
       "id": "fe-sea-asia-india-dry",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "fe-sea-atlantic-dry",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -907,31 +907,31 @@
     {
       "id": "fe-sea-na-india-me",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "fe-sea-na-india-me-reefer",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "fe-sea-pacific-dry",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "fe-sea-suez-dry",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "fe-swift-dzire-tour-oil",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -1645,31 +1645,31 @@
     {
       "id": "jamatia-2024-czech-republic",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Study corroborated; exact value pending"
     },
     {
       "id": "jamatia-2024-hungary",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Study corroborated; exact value pending"
     },
     {
       "id": "jamatia-2024-norway",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Study corroborated; exact value pending"
     },
     {
       "id": "jamatia-2024-poland",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Study corroborated; exact value pending"
     },
     {
       "id": "jamatia-2024-slovakia",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Study corroborated; exact value pending"
     },
     {
@@ -1867,19 +1867,19 @@
     {
       "id": "mat-ais-gwp-area",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-ais-gwp-mass",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-ais-wdp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -1915,7 +1915,7 @@
     {
       "id": "mat-cobaltinst-gwp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -2305,19 +2305,19 @@
     {
       "id": "mat-engels22-ci-high",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-engels22-ci-low",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-engels22-gwp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -2335,7 +2335,7 @@
     {
       "id": "mat-iai-primary",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -2395,43 +2395,43 @@
     {
       "id": "mat-jktyre-bom-carbonblack",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-jktyre-bom-natural",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-jktyre-bom-other",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-jktyre-bom-silica",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-jktyre-bom-steel",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-jktyre-bom-synthetic",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-jktyre-gwp-fu",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -2443,13 +2443,13 @@
     {
       "id": "mat-jktyre-pm-pm10",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-jktyre-pm-pm25",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -2485,67 +2485,67 @@
     {
       "id": "mat-mos-average",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-bf-bof-high",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-bf-bof-low",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-coal-dri-if-high",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-coal-dri-if-low",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-gas-dri-high",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-gas-dri-low",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-scrap-eaf-high",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-scrap-eaf-low",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-syngas-dri-high",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "mat-mos-syngas-dri-low",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
@@ -2599,49 +2599,49 @@
     {
       "id": "mat-nmc811-china",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-nmc811-france",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-tatacrca-fw",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-tatacrca-gwp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-tatacrca-pm",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-tatacrca-wdp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-tatahrc-fw",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-tatahrc-gwp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -2731,37 +2731,37 @@
     {
       "id": "mat-ws26-asia-hdg-gwp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-ws26-asia-hdg-module-d",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-ws26-asia-hdg-wdp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-ws26-global-crc-gwp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-ws26-global-crc-module-d",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "mat-ws26-global-crc-wdp",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -3109,121 +3109,121 @@
     {
       "id": "patil-supp-ageing-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-ageing-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-assembly-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-assembly-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-calendering-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-calendering-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-coating-and-drying-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-coating-and-drying-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-drying-rooms-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-drying-rooms-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-formation-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-formation-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-handling-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-handling-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-mixing-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-mixing-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-slitting-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-slitting-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-testing-electricity",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
       "id": "patil-supp-testing-natural-gas",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
@@ -3265,25 +3265,25 @@
     {
       "id": "patil-xlsx-lca-typa-combined-electricity-acidification",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typa-combined-electricity-climate-change",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typa-combined-electricity-energy-resources-non-renewable",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typa-combined-electricity-eutrophication",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -3313,97 +3313,97 @@
     {
       "id": "patil-xlsx-lca-type-a-coal-indian-average-acidification-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-a-coal-indian-average-climate-change-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-a-coal-indian-average-energy-resources-non-renewable-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-a-coal-indian-average-eutrophication-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-b-combined-electricity-acidification-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-b-combined-electricity-climate-change-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-b-combined-electricity-energy-resources-non-renewable-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-b-combined-electricity-eutrophication-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-b-hard-coal-acidification-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-b-hard-coal-climate-change-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-b-hard-coal-energy-resources-non-renewable-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-type-b-hard-coal-eutrophication-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-hard-coal-electricity-acidification-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-hard-coal-electricity-climate-change-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-hard-coal-electricity-energy-resources-non-renewable-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-hard-coal-electricity-eutrophication-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -3433,49 +3433,49 @@
     {
       "id": "patil-xlsx-lca-typea-nuclear-energy-acidification-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-nuclear-energy-climate-change-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-nuclear-energy-energy-resources-non-renewable-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-nuclear-energy-eutrophication-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-wind-1-3mw-electricity-acidification-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-wind-1-3mw-electricity-climate-change-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-wind-1-3mw-electricity-energy-resources-non-renewable-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "patil-xlsx-lca-typea-wind-1-3mw-electricity-eutrophication-no-lt",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -3517,31 +3517,31 @@
     {
       "id": "supp-a3-kolhapur-large-if",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "supp-a3-kolhapur-medium-if",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "supp-a3-kolhapur-small-cf-elec",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "supp-a3-kolhapur-small-cf-thermal",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "supp-a3-kolhapur-small-if",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -3559,13 +3559,13 @@
     {
       "id": "supp-b2-tour-s-brake-interval",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "supp-b2-tour-s-coolant-interval",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
@@ -4219,7 +4219,7 @@
     {
       "id": "veh_icct24_us_sedan_bev_renewable_reduction",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
@@ -4261,7 +4261,7 @@
     {
       "id": "veh_icct24_us_sedan_phev_reduction",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
@@ -4273,7 +4273,7 @@
     {
       "id": "veh_icct24_us_suv_bev_renewable_reduction",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
@@ -4291,7 +4291,7 @@
     {
       "id": "veh_icct24_us_suv_hev_reduction",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
@@ -4321,7 +4321,7 @@
     {
       "id": "veh_icct24_us_suv_phev_reduction",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Source verification pending"
     },
     {
@@ -6067,85 +6067,85 @@
     {
       "id": "waterpm-sadhukhan-canada-pm",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-canada-water",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-china-pm",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-china-water",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-india-pm",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-india-water",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-indonesia-pm",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-indonesia-water",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-mexico-pm",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-mexico-water",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-russia-pm",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-russia-water",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-turkey-pm",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {
       "id": "waterpm-sadhukhan-turkey-water",
       "grade": "D",
-      "admission": "blocked",
+      "admission": "reference-only",
       "auditStatus": "Independent verification pending"
     },
     {

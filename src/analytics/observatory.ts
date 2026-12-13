@@ -41,3 +41,12 @@ export function summarize(rows:readonly Observation[]){
  gradeMatrix:matrix(rows,'workstream','grade',grades),admissionMatrix:admission.map(a=>({label:({candidate:'Candidates',approved:'Approved','reference-only':'Reference-only',blocked:'Blocked'})[a],counts:grades.map(g=>count(r=>r.admission===a&&r.grade===g))})).filter(r=>r.counts.some(n=>n>0)),geo:limitCounts(counts(rows,'geo'),8),years:[{label:'2019 or earlier',count:count(r=>r.singleYear&&r.year!==null&&r.year<=2019)},{label:'2020–2024',count:count(r=>r.singleYear&&r.year!==null&&r.year>=2020&&r.year<=2024)},{label:'2025–2026',count:count(r=>r.singleYear&&r.year!==null&&r.year>=2025&&r.year<=2026)},{label:'2027 or later',count:count(r=>r.singleYear&&r.year!==null&&r.year>=2027)}],indicators:counts(rows,'indicator').filter(r=>r.label!=='Unspecified').slice(0,6),provenanceMatrix:matrix(rows,'workstream','provenance',provenance),verification:counts(rows,'verification'),provenanceCounts:counts(rows,'provenance'),authority:counts(rows,'authority'),inventory:snapshot.inventory};
 }
 export function exportObservations(rows:readonly Observation[]){const keys=['id','revisionId','name','workstream','geo','year','grade','finalGrade','admission','indicator','module','provenance','verification','authority'] as const;const escape=(v:unknown)=>{let s=String(v??'');if(/^[\s]*[=+\-@]/.test(s)||/^[\t\r\n]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"';};return [keys.join(','),...rows.map(r=>keys.map(k=>escape(r[k])).join(','))].join('\r\n');}
+
+export function observationFacet(rows:readonly Observation[],filters:Filters,key:keyof Filters){
+ const matching=filterObservations(rows,{...filters,[key]:''});
+ const counts=new Map<string,number>();
+ for(const row of matching){const value=key==='year'?String(row.year??'unknown'):row[key];counts.set(value,(counts.get(value)??0)+1);}
+ const options=[...counts.keys()].sort((a,b)=>key==='year'?(Number(b)||0)-(Number(a)||0)||a.localeCompare(b):a.localeCompare(b));
+ if(filters[key]&&!counts.has(filters[key])){options.push(filters[key]);counts.set(filters[key],0);}
+ return {options,counts};
+}

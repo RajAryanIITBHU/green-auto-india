@@ -34,16 +34,16 @@ assert.equal(digest(input.map(r=>r.id).sort().join('\n')),audit.identitySha256,'
 for(const r of input){
  const a=auditMap.get(r.id);
  assert.ok(a&&['A','B','C','D'].includes(a.grade)&&['candidate','reference-only','blocked'].includes(a.admission)&&typeof a.auditStatus==='string'&&a.auditStatus.trim(),'Invalid audit record: '+r.id);
- assert.equal(a.grade==='D',a.admission==='blocked','Grade D eligibility mismatch: '+r.id);
+ assert.ok(a.grade!=='D'||['reference-only','blocked'].includes(a.admission),'Grade D cannot be a calculation candidate: '+r.id);
  r.ai_proposed_grade=a.grade;
  r.admission=a.admission;
- r.ai_grade_reason='Audit 2026-12-13: Grade '+a.grade+'; '+a.auditStatus+'. '+(a.grade==='D'?'Rejected for current use; not necessarily numerically false. ':'')+'Team sign-off remains pending. Original catalogue note: '+(r.ai_grade_reason||'Not recorded');
+ r.ai_grade_reason='Audit 2026-12-13: Grade '+a.grade+'; '+a.auditStatus+'. '+(a.grade==='D'?'Not eligible for calculation; not necessarily numerically false. ':'')+'Team sign-off remains pending. Original catalogue note: '+(r.ai_grade_reason||'Not recorded');
  if(a.grade==='D'||/pending|unresolved|conflict|inconsistency/i.test(a.auditStatus)&&!/team|grade/i.test(a.auditStatus))r.verification_status='unresolved';
  else if(/mirror|secondary|indexed|corroborat/i.test(a.auditStatus))r.verification_status='indirect_support';
  else if(/derived.*verified|recomputed/i.test(a.auditStatus)&&!/provisional/i.test(a.auditStatus))r.verification_status='derived_recomputed';
 }
 for(const [grade,count] of Object.entries({A:19,B:201,C:661,D:150}))assert.equal(input.filter(r=>r.ai_proposed_grade===grade).length,count,'Audit grade count: '+grade);
-for(const [admission,count] of Object.entries({candidate:291,'reference-only':590,blocked:150}))assert.equal(input.filter(r=>r.admission===admission).length,count,'Audit admission count: '+admission);
+for(const [admission,count] of Object.entries({candidate:291,'reference-only':724,blocked:16}))assert.equal(input.filter(r=>r.admission===admission).length,count,'Audit admission count: '+admission);
 
 const display={battery:'Battery','freight-eol':'Freight & end-of-life','water-pm':'Water & particulate matter',vehicles:'Vehicles',materials:'Materials','grid-energy':'Grid & energy',manufacturing:'Manufacturing'};
 const unknown='Unspecified';
