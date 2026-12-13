@@ -1,6 +1,6 @@
 export const groups = [
   {label:'Explore Data', items:[['/data-observatory','Data Observatory'],['/datasets','Dataset Explorer'],['/components','Component Intelligence']]},
-  {label:'Assess', items:[['/assessment','LCA Assessment'],['/results','Assessment Results'],['/scenarios','Scenario Simulator']]},
+  {label:'Assess', items:[['/assessment','LCA Studio'],['/assessment/history','Assessment History'],['/assessment/compare','Compare Assessments'],['/scenarios','Scenario Simulator']]},
   {label:'Compare', items:[['/benchmarks','India vs Global'],['/vehicle-comparison','Vehicle Comparison']]},
   {label:'Insights', items:[['/energy','Energy & Grid Intelligence'],['/battery','Battery Intelligence'],['/decarbonization','Decarbonization Explorer'],['/atlas','India Automotive Atlas']]},
   {label:'Resources', items:[['/scope','Project Scope'],['/methodology','Methodology'],['/quality','Data Quality & Transparency'],['/case-studies','Case Studies'],['/developers','Developer Resources']]},
@@ -21,7 +21,7 @@ export const mobileNavigation = [
   {label:'Home',to:'/',icon:'home'},
   {label:'Data',to:'/datasets',icon:'database'},
   {label:'Assess',to:'/assessment',icon:'calculator'},
-  {label:'Results',to:'/results',icon:'insights'},
+  {label:'Results',to:'/assessment/history',icon:'insights'},
 ] as const;
 
 const matches=(pathname:string,to:string)=>pathname===to||(to!=='/'&&pathname.startsWith(to+'/'));
@@ -31,7 +31,8 @@ export function isPrimaryActive(pathname:string,item:typeof primaryNavigation[nu
 }
 export function isMobileActive(pathname:string,item:typeof mobileNavigation[number]):boolean {
   if(item.to==='/datasets')return groups[0].items.some(([to])=>matches(pathname,to));
-  if(item.to==='/assessment')return matches(pathname,'/assessment')||matches(pathname,'/scenarios');
+  if(item.to==='/assessment')return (matches(pathname,'/assessment')&&!matches(pathname,'/assessment/history')&&!pathname.endsWith('/results'))||matches(pathname,'/scenarios');
+  if(item.to==='/assessment/history')return matches(pathname,item.to)||pathname.endsWith('/results')||pathname==='/results';
   return matches(pathname,item.to);
 }
 
