@@ -13,7 +13,7 @@ export function GlobalNavigationShell(){
    <nav aria-label="Main navigation" className="gai-desktop-nav">
     {primaryNavigation.map(item=>{const Icon=icons[item.icon];const active=isPrimaryActive(pathname,item);return <Link key={item.to} to={item.to} className="gai-nav-item" data-active={active} aria-current={pathname===item.to?'page':active?'location':undefined}><Icon size={16} aria-hidden="true"/><span>{item.label}</span></Link>})}
    </nav>
-   <Button asChild className="gai-nav-cta"><Link to="/assessment">Start assessment</Link></Button>
+   <Button asChild className="gai-nav-cta"><Link to="/assessment">Start Life Cycle Assessment</Link></Button>
    <Link className="gai-mobile-search" to="/datasets" aria-label="Search datasets"><Search size={22} aria-hidden="true"/></Link>
   </div>
   <nav className="shell gai-mobile-nav" aria-label="Mobile section navigation">
