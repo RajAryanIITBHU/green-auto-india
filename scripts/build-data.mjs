@@ -26,6 +26,25 @@ assert.equal(supplement.length,3);
 assert.ok(supplement.every(r=>r.admission==='reference-only'&&r.valueStatus==='available'&&Number.isFinite(r.value)));
 const input=[...originalInput,...supplement];
 assert.equal(new Set(input.map(r=>r.id)).size,input.length,'Duplicate input IDs');
+const audit=JSON.parse(await readFile(new URL('../data/audit-2026-12-13.json',import.meta.url),'utf8'));
+assert.equal(audit.records.length,input.length,'Audit coverage mismatch');
+const auditMap=new Map(audit.records.map(r=>[r.id,r]));
+assert.equal(auditMap.size,input.length,'Duplicate audit IDs');
+assert.equal(digest(input.map(r=>r.id).sort().join('\n')),audit.identitySha256,'Audit record identity mismatch');
+for(const r of input){
+ const a=auditMap.get(r.id);
+ assert.ok(a&&['A','B','C','D'].includes(a.grade)&&['candidate','reference-only','blocked'].includes(a.admission)&&typeof a.auditStatus==='string'&&a.auditStatus.trim(),'Invalid audit record: '+r.id);
+ assert.equal(a.grade==='D',a.admission==='blocked','Grade D eligibility mismatch: '+r.id);
+ r.ai_proposed_grade=a.grade;
+ r.admission=a.admission;
+ r.ai_grade_reason='Audit 2026-12-13: Grade '+a.grade+'; '+a.auditStatus+'. '+(a.grade==='D'?'Rejected for current use; not necessarily numerically false. ':'')+'Team sign-off remains pending. Original catalogue note: '+(r.ai_grade_reason||'Not recorded');
+ if(a.grade==='D'||/pending|unresolved|conflict|inconsistency/i.test(a.auditStatus)&&!/team|grade/i.test(a.auditStatus))r.verification_status='unresolved';
+ else if(/mirror|secondary|indexed|corroborat/i.test(a.auditStatus))r.verification_status='indirect_support';
+ else if(/derived.*verified|recomputed/i.test(a.auditStatus)&&!/provisional/i.test(a.auditStatus))r.verification_status='derived_recomputed';
+}
+for(const [grade,count] of Object.entries({A:19,B:201,C:661,D:150}))assert.equal(input.filter(r=>r.ai_proposed_grade===grade).length,count,'Audit grade count: '+grade);
+for(const [admission,count] of Object.entries({candidate:291,'reference-only':590,blocked:150}))assert.equal(input.filter(r=>r.admission===admission).length,count,'Audit admission count: '+admission);
+
 const display={battery:'Battery','freight-eol':'Freight & end-of-life','water-pm':'Water & particulate matter',vehicles:'Vehicles',materials:'Materials','grid-energy':'Grid & energy',manufacturing:'Manufacturing'};
 const unknown='Unspecified';
 const val=s=>typeof s==='string'&&s.trim()?s.trim():unknown;
@@ -43,7 +62,7 @@ const sources=new Map(),geos=new Map(),subjects=new Map();
 for(const r of input){
  assert.ok(Object.hasOwn(display,r.workstream),'Unexpected workstream '+r.workstream);
  assert.ok(['candidate','reference-only','blocked'].includes(r.admission),'No automatic approvals');
- assert.ok(['B','C','Ungraded'].includes(r.ai_proposed_grade),'Unexpected proposed grade');
+ assert.ok(['A','B','C','D'].includes(r.ai_proposed_grade),'Unexpected proposed grade');
  assert.ok(['available','withheld'].includes(r.valueStatus));
  const visible=r.valueStatus==='available';
  assert.ok(visible&&Number.isFinite(r.value),'Every catalogue value must be available');
@@ -57,7 +76,7 @@ for(const r of input){
  const subjectId=stable('subject',r.workstream);
  if(!subjects.has(r.workstream))subjects.set(r.workstream,{kind:'subject',id:subjectId,label:display[r.workstream],parentId:null,subjectType:'workstream'});
  const revisionId=r.id+':1';
- data.catalog.push({id:r.id,revisionId,revision:1,name:val(r.name),workstream:display[r.workstream],rawWorkstream:r.workstream,category:val(r.category),value:r.value,valueStatus:r.valueStatus,unit:val(r.unit),indicator:val(r.indicator),sourceId,referencePeriod:reference(r),rawReferencePeriod:val(r.data_year),sourceLocator:r.locator||null,geographyIds:[geoId],subjectIds:[subjectId],dependencies:[],boundary:{stage:knownStages.has(r.module)?r.module:'other',description:val(r.boundary)},rawModule:r.module,provenance:val(r.provenance),recordOrigin:val(r.record_origin),method:visible?val(r.method):'Not included in this public metadata projection.',verificationStatus:r.verification_status,admission:r.admission,uncertainty:visible?val(r.uncertainty):'Not included in this public metadata projection.',licence:r.license,sourceAuthorityRank:rr,sourceAuthority:val(r.source_authority),assumptions:[],notes:['Original compiled numerical research result. Source licence, review status and calculation eligibility retained.']});
+ data.catalog.push({id:r.id,revisionId,revision:1,name:val(r.name),workstream:display[r.workstream],rawWorkstream:r.workstream,category:val(r.category),value:r.value,valueStatus:r.valueStatus,unit:val(r.unit),indicator:val(r.indicator),sourceId,referencePeriod:reference(r),rawReferencePeriod:val(r.data_year),sourceLocator:r.locator||null,geographyIds:[geoId],subjectIds:[subjectId],dependencies:[],boundary:{stage:knownStages.has(r.module)?r.module:'other',description:val(r.boundary)},rawModule:r.module,provenance:val(r.provenance),recordOrigin:val(r.record_origin),method:visible?val(r.method):'Not included in this public metadata projection.',verificationStatus:r.verification_status,admission:r.admission,uncertainty:visible?val(r.uncertainty):'Not included in this public metadata projection.',licence:r.license,sourceAuthorityRank:rr,sourceAuthority:val(r.source_authority),assumptions:[],notes:['Original compiled numerical research result; 2026-12-13 audit grade and eligibility applied. Source licence retained; independent team review pending.']});
  data.reviews.push({id:'review-'+revisionId,revisionId,proposedGrade:r.ai_proposed_grade==='Ungraded'?null:r.ai_proposed_grade,finalGrade:null,verificationStatus:r.verification_status,decision:'pending',reviewStatus:'pending_team_review',priority:r.review_priority||null,requiredCheck:r.ai_required_check||null,publicEvidenceNote:val(r.ai_grade_reason),reviewedAt:null});
 }
 data.sources=[...sources.values()];

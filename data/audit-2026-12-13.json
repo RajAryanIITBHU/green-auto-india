@@ -1,0 +1,6194 @@
+{
+  "source": "Green_Auto_India_Audit_Master_1031_ABCD.csv",
+  "auditDate": "2026-12-13",
+  "reviewStatus": "pending_team_review",
+  "identitySha256": "27bc6f61c0d593df6fd98839c3b3130ce8498c2dffcb6b689b187f71aedc49ee",
+  "records": [
+    {
+      "id": "fe-battery-hydromet-lfp-in-diesel",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-in-elec",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-in-h2so4",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-in-lime",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-in-ng",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-in-soda",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-in-water",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-out-graphite",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-out-li2co3",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-out-solidwaste",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-lfp-out-wastewater",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-in-diesel",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-in-elec",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-in-h2o2",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-in-h2so4",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-in-lime",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-in-naoh",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-in-ng",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-in-soda",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-in-water",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-out-co",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-out-graphite",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-out-li2co3",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-out-mn",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-out-ni",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-out-solidwaste",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-hydromet-nmc532-out-wastewater",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-in-diesel",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-in-elec",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-in-lime",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-in-n2",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-in-ng",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-in-water",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-out-al",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-out-blackmass",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-out-cu",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-out-fluedust",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-out-solidwaste",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-out-steel",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-lfp-out-water",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-in-diesel",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-in-elec",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-in-lime",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-in-n2",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-in-ng",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-in-water",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-out-al",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-out-blackmass",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-out-cu",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-out-fluedust",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-out-solidwaste",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-out-steel",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-battery-pretreat-nmc532-out-water",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-bw-recovery-2024-25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "fe-bw-recovery-2025-26",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "fe-bw-recovery-2026-27-onwards",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "fe-bw-recycled-2027-28",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "fe-bw-recycled-2028-29",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "fe-bw-recycled-2029-30",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "fe-bw-recycled-2030-31-onwards",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "fe-delhi-nonexhaust",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-delhi-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-elv-epr-2025-30",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-elv-epr-2030-35",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-elv-epr-2035-40-and-onward",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-ev-14-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-ev-18.5-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-ev-55-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-ev-mcv-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-ev-scv-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-gwp-r1234yf",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "fe-gwp-r134a",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "fe-hcv1-diesel-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-hcv2-diesel-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-hcv3-diesel-ttw",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-hcv3-diesel-wtt",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-hcv3-diesel-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-mac-charge-high",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-charge-low",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-initialloss-high",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-initialloss-low",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-lifetime-high",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-lifetime-low",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-opleak-high",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-opleak-low",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-recovery-high",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-recovery-low",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-residual-high",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-mac-residual-low",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-accomp-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-accomp-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-airfilter-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-airfilter-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-aux-batt-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-aux-batt-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-belt-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-belt-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-brakehydraulic-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-brakehydraulic-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-oilfilter-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-oilfilter-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-radiator-indicative",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-sparkplug-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-sparkplug-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-steeringoil-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-steeringoil-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-tyre-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-tyre-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-wipers-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-maint-wipers-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "fe-manufacturing-compare-lfp",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-manufacturing-compare-nmc532",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "fe-mcv1-diesel-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-mcv2-cng-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-mcv2-diesel-ttw",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-mcv2-diesel-wtt",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-mcv2-diesel-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-parl-rail",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "fe-parl-road",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "fe-pm-2w-roadwear-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-2w-roadwear-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-2w-tyre-brake-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-2w-tyre-brake-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-car-roadwear-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-car-roadwear-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-car-tyre-brake-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-car-tyre-brake-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-hdt-roadwear-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-hdt-roadwear-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-hdt-tyre-brake-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-hdt-tyre-brake-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-ldt-roadwear-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-ldt-roadwear-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-ldt-tyre-brake-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-pm-ldt-tyre-brake-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "fe-rail-diesel-fuel-wtw",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "fe-rail-india-wtw",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "fe-rail-us-wtw",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "fe-road-diesel-fuel-wtw",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "fe-road-petrol-fuel-wtw",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "fe-scv-cng-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-scv-diesel-ttw",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-scv-diesel-wtt",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-scv-diesel-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-scv-petrol-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-sea-asia-india-dry",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "fe-sea-atlantic-dry",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "fe-sea-global-dry",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Secondary numerical corroboration"
+    },
+    {
+      "id": "fe-sea-global-reefer",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Secondary numerical corroboration"
+    },
+    {
+      "id": "fe-sea-intra-india-me",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Secondary numerical corroboration"
+    },
+    {
+      "id": "fe-sea-na-india-me",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "fe-sea-na-india-me-reefer",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "fe-sea-pacific-dry",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "fe-sea-suez-dry",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "fe-swift-dzire-tour-oil",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "fe-tt-diesel-ttw",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-tt-diesel-wtt",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-tt-diesel-wtw",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original PDF value matched - provisional grade B"
+    },
+    {
+      "id": "fe-tyre-epr-discount",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "fe-tyre-epr-new",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-history-2013",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2014",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2015",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2016",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2017",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2018",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2019",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2020",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2021",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2022",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2023",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-history-2024",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-cea-td-2022",
+      "grade": "A",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-td-2023",
+      "grade": "A",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v20-avg",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v20-bm",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v20-cm",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v20-om",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v21-1000kwh",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Derived arithmetic; parent provisional"
+    },
+    {
+      "id": "grid-energy-cea-v21-avg",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v21-bm",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v21-cm",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v21-om",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v22-1000kwh",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Derived arithmetic; parent provisional"
+    },
+    {
+      "id": "grid-energy-cea-v22-avg",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Provisional - mirror matched"
+    },
+    {
+      "id": "grid-energy-cea-v22-avg-domestic",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Provisional - mirror matched"
+    },
+    {
+      "id": "grid-energy-cea-v22-bm",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v22-cm",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cea-v22-om",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-ceew-biomass-withdrawal",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-coal-ct-consumption",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-coal-ct-withdrawal",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-coal-otc-consumption",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-coal-otc-withdrawal",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-gas-ct-consumption",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-gas-ct-withdrawal",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-nuclear-ct-consumption",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-nuclear-ct-withdrawal",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-nuclear-otc-consumption",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-ceew-nuclear-otc-withdrawal",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-chalmers-grid-eastern",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-chalmers-grid-north-eastern",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-chalmers-grid-northern",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-chalmers-grid-southern",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-cstep-biomass-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-biomass-withdrawal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-coal-ct-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-coal-ct-withdrawal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-coal-otc-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-coal-otc-withdrawal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-fossil-ct-consumption",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source text matched - quality unresolved"
+    },
+    {
+      "id": "grid-energy-cstep-fossil-ct-withdrawal",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source text matched - quality unresolved"
+    },
+    {
+      "id": "grid-energy-cstep-fossil-otc-consumption",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source text matched - quality unresolved"
+    },
+    {
+      "id": "grid-energy-cstep-fossil-otc-withdrawal",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source text matched - quality unresolved"
+    },
+    {
+      "id": "grid-energy-cstep-hydro-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-nuclear-ct-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-nuclear-ct-withdrawal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-nuclear-otc-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-nuclear-otc-withdrawal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-cstep-solar-consumption",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Value matched; quality unresolved"
+    },
+    {
+      "id": "grid-energy-cstep-solar-withdrawal",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Value matched; quality unresolved"
+    },
+    {
+      "id": "grid-energy-ember-asia-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-ember-brazil-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-ember-china-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-ember-european-union-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-ember-india-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-ember-japan-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-ember-latin-america-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-ember-russia-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-ember-united-states-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-ember-world-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "grid-energy-irena-baseline-consumption",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-irena-baseline-withdrawal",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-irena-cea1-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-irena-cea1-withdrawal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-irena-cea2-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-irena-cea2-withdrawal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-irena-reference-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-irena-reference-withdrawal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-irena-remap-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-irena-remap-withdrawal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "grid-energy-linear-cps-2030",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Derived recomputed; grade proposed"
+    },
+    {
+      "id": "grid-energy-linear-cps-2040",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Derived recomputed; grade proposed"
+    },
+    {
+      "id": "grid-energy-linear-cps-mean-2026-40",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Derived recomputed; grade proposed"
+    },
+    {
+      "id": "grid-energy-linear-cps-total-2026-40",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Derived recomputed; grade proposed"
+    },
+    {
+      "id": "grid-energy-linear-nzs-2030",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Derived recomputed; grade proposed"
+    },
+    {
+      "id": "grid-energy-linear-nzs-2040",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Derived recomputed; grade proposed"
+    },
+    {
+      "id": "grid-energy-linear-nzs-mean-2026-40",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Derived recomputed; grade proposed"
+    },
+    {
+      "id": "grid-energy-linear-nzs-total-2026-40",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Derived recomputed; grade proposed"
+    },
+    {
+      "id": "grid-energy-mallapragada-coal-lower",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-mallapragada-coal-upper",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-mallapragada-lng-lower",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-mallapragada-lng-upper",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "grid-energy-niti-baseline-2020",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-niti-baseline-2025",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-niti-cps-2050",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-niti-cps-2070",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-niti-nzs-2050",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-niti-nzs-2070",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "grid-energy-pfc-atc-2023",
+      "grade": "A",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-pfc-atc-2024",
+      "grade": "A",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "grid-energy-sfc-cng-ttw",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "grid-energy-sfc-cng-wtt",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "grid-energy-sfc-cng-wtw",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "grid-energy-sfc-diesel-ttw",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "grid-energy-sfc-diesel-wtt",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "grid-energy-sfc-diesel-wtw",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "grid-energy-sfc-petrol-ttw",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "grid-energy-sfc-petrol-wtt",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "grid-energy-sfc-petrol-wtw",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - methodology unresolved"
+    },
+    {
+      "id": "grid-energy-wall-sensitivity-10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Derived arithmetic; parent provisional"
+    },
+    {
+      "id": "grid-energy-wall-sensitivity-15",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Derived arithmetic; parent provisional"
+    },
+    {
+      "id": "grid-energy-wall-sensitivity-5",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Derived arithmetic; parent provisional"
+    },
+    {
+      "id": "jamatia-2024-czech-republic",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Study corroborated; exact value pending"
+    },
+    {
+      "id": "jamatia-2024-hungary",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Study corroborated; exact value pending"
+    },
+    {
+      "id": "jamatia-2024-norway",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Study corroborated; exact value pending"
+    },
+    {
+      "id": "jamatia-2024-poland",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Study corroborated; exact value pending"
+    },
+    {
+      "id": "jamatia-2024-slovakia",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Study corroborated; exact value pending"
+    },
+    {
+      "id": "kuki-catl-40kwh-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Derived value verified"
+    },
+    {
+      "id": "kuki-catl-aware-water-scarcity-footprint",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "kuki-catl-energy-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "kuki-catl-ghg",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "kuki-catl-water-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "kuki-samsung-energy-consumption",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "kuki-samsung-ghg",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Match with source inconsistency"
+    },
+    {
+      "id": "kuki-samsung-nmp-solvent-use",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "kuki-samsung-water-withdrawals",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "kuki-sk-innovation-natural-gas-only",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "kuki-sk-innovation-nmp-solvent-use",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "kuki-sk-innovation-reported-plant-water-use",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "llamas-lfp-40kwh",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Derived value verified"
+    },
+    {
+      "id": "llamas-lfp-cathode-production-contribution",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "llamas-lfp-total-battery-production",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "llamas-nmc811-40kwh",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Derived value verified"
+    },
+    {
+      "id": "llamas-nmc811-cathode-production-contribution",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "llamas-nmc811-total-battery-production",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-lfp-china-lower",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-lfp-china-upper",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-lfp-germany-lower",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-lfp-germany-upper",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-lfp-global",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-lfp-norway-lower",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-lfp-norway-upper",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-nmc811-china-lower",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-nmc811-china-upper",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-nmc811-germany-lower",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-nmc811-germany-upper",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-nmc811-global",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-nmc811-norway-lower",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "manjong-nmc811-norway-upper",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "mat-ais-gwp-area",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-ais-gwp-mass",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-ais-wdp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-anl25-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "mat-anl25-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "mat-anl25-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "mat-ceew-average",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-ceew-coal-if",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-cobaltinst-gwp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-dai19-al-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-al-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-al-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-al-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-binder-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-binder-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-binder-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-binder-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-cu-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-cu-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-cu-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-cu-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-dmc-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-dmc-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-dmc-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-dmc-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-ec-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-ec-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-ec-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-ec-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-electronics-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-electronics-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-electronics-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-electronics-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-glycol-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-glycol-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-glycol-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-glycol-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-graphite-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-graphite-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-graphite-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-graphite-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-insulation-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-insulation-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-insulation-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-insulation-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-lipf6-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-lipf6-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-lipf6-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-lipf6-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-nmc111-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-nmc111-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-nmc111-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-nmc111-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-nmp-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-nmp-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-nmp-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-nmp-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pe-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pe-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pe-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pe-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pet-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pet-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pet-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pet-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pp-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pp-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pp-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-pp-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-steel-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-steel-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-steel-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-dai19-steel-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "mat-engels22-ci-high",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-engels22-ci-low",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-engels22-gwp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-hpal24-economic",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-hpal24-mass",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-iai-primary",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-ica26-cathode-fossils",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-ica26-cathode-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-ica26-cathode-wdp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-ica26-conc-fossils",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-ica26-conc-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-ica26-conc-wdp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-ica26-contained-fossils",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-ica26-contained-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-ica26-contained-wdp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-jktyre-bom-carbonblack",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-jktyre-bom-natural",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-jktyre-bom-other",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-jktyre-bom-silica",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-jktyre-bom-steel",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-jktyre-bom-synthetic",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-jktyre-gwp-fu",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-jktyre-gwp-tyre",
+      "grade": "A",
+      "admission": "reference-only",
+      "auditStatus": "Derived values verified"
+    },
+    {
+      "id": "mat-jktyre-pm-pm10",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-jktyre-pm-pm25",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-jktyre-water-fu",
+      "grade": "A",
+      "admission": "reference-only",
+      "auditStatus": "Derived values verified"
+    },
+    {
+      "id": "mat-kelly21-carbonate-gwp-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in secondary source"
+    },
+    {
+      "id": "mat-kelly21-carbonate-gwp-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in secondary source"
+    },
+    {
+      "id": "mat-kelly21-carbonate-water-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in secondary source"
+    },
+    {
+      "id": "mat-kelly21-carbonate-water-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in secondary source"
+    },
+    {
+      "id": "mat-mos-average",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-bf-bof-high",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-bf-bof-low",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-coal-dri-if-high",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-coal-dri-if-low",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-gas-dri-high",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-gas-dri-low",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-scrap-eaf-high",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-scrap-eaf-low",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-syngas-dri-high",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-mos-syngas-dri-low",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "mat-niti-average-primary",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mat-niti-electricity",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mat-niti-primary-high",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mat-niti-primary-low",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mat-niti-primary-output",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mat-niti-secondary-high",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mat-niti-secondary-low",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mat-niti-secondary-output",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mat-nmc811-china",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-nmc811-france",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-tatacrca-fw",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-tatacrca-gwp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-tatacrca-pm",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-tatacrca-wdp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-tatahrc-fw",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-tatahrc-gwp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-tatahrc-pm",
+      "grade": "A",
+      "admission": "reference-only",
+      "auditStatus": "Derived values verified"
+    },
+    {
+      "id": "mat-tatahrc-wdp",
+      "grade": "A",
+      "admission": "reference-only",
+      "auditStatus": "Derived values verified"
+    },
+    {
+      "id": "mat-worldsteel-avg-co2",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-worldsteel-avg-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Superseded historical value"
+    },
+    {
+      "id": "mat-worldsteel-avg-ghg",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Superseded historical value"
+    },
+    {
+      "id": "mat-worldsteel-bf-co2",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-worldsteel-bf-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Superseded historical value"
+    },
+    {
+      "id": "mat-worldsteel-bf-ghg",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Superseded historical value"
+    },
+    {
+      "id": "mat-worldsteel-dri-co2",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-worldsteel-dri-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Superseded historical value"
+    },
+    {
+      "id": "mat-worldsteel-dri-ghg",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Superseded historical value"
+    },
+    {
+      "id": "mat-worldsteel-scrap-co2",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "mat-worldsteel-scrap-energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Superseded historical value"
+    },
+    {
+      "id": "mat-worldsteel-scrap-ghg",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Superseded historical value"
+    },
+    {
+      "id": "mat-ws26-asia-hdg-gwp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-ws26-asia-hdg-module-d",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-ws26-asia-hdg-wdp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-ws26-global-crc-gwp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-ws26-global-crc-module-d",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mat-ws26-global-crc-wdp",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "mfg-anl-vma10-al-casting",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-forging",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-glass",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-iron-casting",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-machining",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-pp-injection",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-rubber-moulding",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-stamping",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-vehicle-compressed-air",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-vehicle-heating",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-vehicle-hvac",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-vehicle-material-handling",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-vehicle-painting",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-anl-vma10-vehicle-welding",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "mfg-teri-chennai-forging-electric",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mfg-teri-chennai-forging-thermal",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "mfg-teri-chennai-forging-total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Recommended; pending team sign-off"
+    },
+    {
+      "id": "nature-2024-lfp-p5",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "nature-2024-lfp-p50",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "nature-2024-lfp-p95",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "nature-2024-nmc811-p5",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "nature-2024-nmc811-p50",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "nature-2024-nmc811-p95",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "niti-2023-lfp-cell-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-lfp-module-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-lfp-pack-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-lfp-total",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-lmo-cell-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-lmo-module-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-lmo-pack-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-lmo-total",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nca-cell-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nca-module-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nca-pack-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nca-total",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc111-cell-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc111-module-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc111-pack-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc111-total",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc532-cell-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc532-module-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc532-pack-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc532-total",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc622-cell-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc622-module-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc622-pack-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc622-total",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc811-cell-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc811-module-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc811-pack-subtotal",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "niti-2023-nmc811-total",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "patil-paper-base",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Corroborated; publisher pending"
+    },
+    {
+      "id": "patil-paper-base-40kwh",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Derived value verified"
+    },
+    {
+      "id": "patil-paper-shift",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "patil-paper-shift-40kwh",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Derived value verified"
+    },
+    {
+      "id": "patil-supp-40kwh-electricity",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Derived value verified"
+    },
+    {
+      "id": "patil-supp-40kwh-natural-gas",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Derived value verified"
+    },
+    {
+      "id": "patil-supp-ageing-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-ageing-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-assembly-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-assembly-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-calendering-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-calendering-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-coating-and-drying-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-coating-and-drying-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-drying-rooms-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-drying-rooms-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-formation-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-formation-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-handling-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-handling-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-mixing-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-mixing-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-slitting-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-slitting-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-testing-electricity",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-testing-natural-gas",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "patil-supp-vacuum-drying-electricity",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "patil-supp-vacuum-drying-natural-gas",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "patil-supp-washing-electricity",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "patil-supp-washing-natural-gas",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "patil-supp-winding-electricity",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "patil-supp-winding-natural-gas",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source numerical match"
+    },
+    {
+      "id": "patil-xlsx-lca-typa-combined-electricity-acidification",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typa-combined-electricity-climate-change",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typa-combined-electricity-energy-resources-non-renewable",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typa-combined-electricity-eutrophication",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-a-actual-electricity-mix-tamilnadu-acidification",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-a-actual-electricity-mix-tamilnadu-climate-change",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Pending original source"
+    },
+    {
+      "id": "patil-xlsx-lca-type-a-actual-electricity-mix-tamilnadu-energy-resources-non-renewable",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-a-actual-electricity-mix-tamilnadu-eutrophication",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-a-coal-indian-average-acidification-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-a-coal-indian-average-climate-change-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-a-coal-indian-average-energy-resources-non-renewable-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-a-coal-indian-average-eutrophication-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-b-combined-electricity-acidification-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-b-combined-electricity-climate-change-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-b-combined-electricity-energy-resources-non-renewable-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-b-combined-electricity-eutrophication-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-b-hard-coal-acidification-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-b-hard-coal-climate-change-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-b-hard-coal-energy-resources-non-renewable-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-type-b-hard-coal-eutrophication-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-hard-coal-electricity-acidification-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-hard-coal-electricity-climate-change-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-hard-coal-electricity-energy-resources-non-renewable-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-hard-coal-electricity-eutrophication-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-hydro-power-acidification-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-hydro-power-climate-change-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-hydro-power-energy-resources-non-renewable-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-hydro-power-eutrophication-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-nuclear-energy-acidification-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-nuclear-energy-climate-change-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-nuclear-energy-energy-resources-non-renewable-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-nuclear-energy-eutrophication-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-wind-1-3mw-electricity-acidification-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-wind-1-3mw-electricity-climate-change-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-wind-1-3mw-electricity-energy-resources-non-renewable-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "patil-xlsx-lca-typea-wind-1-3mw-electricity-eutrophication-no-lt",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "supp-a3-eu-al-melt-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "supp-a3-eu-al-melt-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "supp-a3-eu-ci-induction-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "supp-a3-eu-ci-induction-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "supp-a3-eu-steel-eaf-high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "supp-a3-eu-steel-eaf-low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "supp-a3-kolhapur-large-if",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "supp-a3-kolhapur-medium-if",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "supp-a3-kolhapur-small-cf-elec",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "supp-a3-kolhapur-small-cf-thermal",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "supp-a3-kolhapur-small-if",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "supp-a3-shriram-ci",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in indexed source excerpt"
+    },
+    {
+      "id": "supp-b2-tour-s-air-filter",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "supp-b2-tour-s-brake-interval",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "supp-b2-tour-s-coolant-interval",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "supp-b2-tour-s-coolant-volume",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "supp-b2-tour-s-gear-volume",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "supp-b2-tour-s-oil-volume",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "supp-b2-tour-s-spark-km",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "supp-b2-tour-s-spark-month",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "supp-c3-japan-press-diesel",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "supp-c3-japan-press-elec",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "supp-c3-japan-press-kerosene",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "supp-c3-japan-shred-diesel",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "supp-c3-japan-shred-elec",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "supp-c3-japan-shred-heavy-oil",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "supp-c3-japan-shred-kerosene",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "supp-c3-mayapuri-recoverability",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "supp-c3-mayapuri-recyclability",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_anl10_al_cast_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_al_cast_naturalgas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_bom_al_cast",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_bom_forged",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_bom_iron_cast",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_bom_poly_compression",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_bom_poly_injection",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_bom_steel_machined",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_bom_steel_stamp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_compressed_air",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_forging_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_forging_naturalgas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_handling_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_hdpe_blow_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_hdpe_propane",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_heat_naturalgas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_hvac_light",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_iron_cast_coal",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_iron_cast_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_iron_cast_fueloil",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_iron_cast_naturalgas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_machining_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_paint_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_paint_naturalgas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pp_injection_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pp_injection_fueloil",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pp_injection_gasoline",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pp_injection_naturalgas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pp_injection_propane",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pvc_diesel",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pvc_fueloil",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pvc_injection_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pvc_lpg",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pvc_process_oil",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_pvc_propane",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_rubber_mold_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_rubber_mold_naturalgas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_stamping_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_stamping_naturalgas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_thermoset_mold_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_vma_total_co2",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_vma_total_primary_energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_anl10_weld_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct21_china_bev_reduction_high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_china_bev_reduction_low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_china_small_lifetime",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_china_suv_lifetime",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_cn_byd_song_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_cn_byd_song_gasoline",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_cn_gasoline_ttw",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_cn_gasoline_wtt",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_cn_grid_steps",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_cn_roewe_ei6_electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_cn_roewe_ei6_gasoline",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_europe_bev_reduction_high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_europe_bev_reduction_low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_bev_hatchback_cons",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_bev_sedan_cons",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_bev_suv_cons",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_cng_hatchback_cons",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_cng_sedan_cons",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_cng_suv_cons",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_cng_ttw_2021",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_cng_ttw_2030",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_cng_wtt_2021",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_cng_wtt_2030",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_diesel_hatchback_cons",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_diesel_sedan_cons",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_diesel_suv_cons",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_diesel_ttw_2021",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_diesel_ttw_2030",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_diesel_wtt_2021",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_diesel_wtt_2030",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_gasoline_hatchback_cons",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_gasoline_sedan_cons",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_gasoline_suv_cons",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_gasoline_ttw_2021",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_gasoline_ttw_2030",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_gasoline_wtt_2021",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_gasoline_wtt_2030",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_grid_2021_sds",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_grid_2021_steps",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_grid_2030_sds",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_ind_grid_2030_steps",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_india_bev_reduction_high",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_india_bev_reduction_low",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_india_small_lifetime",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_india_suv_lifetime",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_usa_bev_reduction_high",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_usa_bev_reduction_low",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_icct21_usa_small_lifetime",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct21_usa_suv_lifetime",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "veh_icct24_us_phev_utility",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_sedan_bev_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_sedan_bev_renewable_reduction",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "veh_icct24_us_sedan_bev_steps_reduction",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_sedan_hev_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_sedan_ice_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_sedan_lifetime",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_sedan_phev_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_sedan_phev_electric_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_sedan_phev_reduction",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_bev_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_bev_renewable_reduction",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_bev_steps_reduction",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_hev_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_hev_reduction",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_ice_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_lifetime",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_phev_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_phev_electric_cons",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct24_us_suv_phev_reduction",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Source verification pending"
+    },
+    {
+      "id": "veh_icct25_eu_bev",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct25_eu_bev_renewable",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct25_eu_cng_ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct25_eu_diesel_ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct25_eu_fcev_naturalgas",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct25_eu_fcev_renewable_hydrogen",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct25_eu_gasoline_ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct25_eu_hev",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_icct25_eu_phev",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "veh_jpn20_assembly_share",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_jpn20_intensity",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_jpn20_materials_share",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_jpn20_parts_share",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_jpn20_total_energy",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_tata24_punch_25_capacity",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_tata24_punch_25_motor",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_tata24_punch_25_range",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_tata24_punch_35_capacity",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_tata24_punch_35_motor",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_tata24_punch_35_range",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "veh_teri_comet_ev_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_diesel_material",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "veh_teri_creta_diesel_oem_logistics",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "veh_teri_creta_diesel_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_diesel_use",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source matched; grade proposed"
+    },
+    {
+      "id": "veh_teri_creta_ev_mass",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_ev_material",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_ev_oem_logistics",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_ev_rated",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_ev_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_ev_use",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_petrol_mass",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_petrol_material",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_petrol_oem_logistics",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_petrol_rated",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_petrol_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_creta_petrol_use",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_grand_vitara_hev_mass",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_grand_vitara_hev_rated",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_grand_vitara_hev_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_hycross_hev_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_nexon_ev_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_cng_mass",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_cng_rated",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_cng_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_ev_mass",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_ev_material",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_ev_oem_logistics",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_ev_rated",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_ev_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_ev_use",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_petrol_mass",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_petrol_material",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_petrol_oem_logistics",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_petrol_rated",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_petrol_total",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_teri_punch_petrol_use",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Verified - original PDF table matched"
+    },
+    {
+      "id": "veh_toyota25_hyryder_awdat_economy",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_toyota25_hyryder_cng_economy",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_toyota25_hyryder_hev_economy",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_toyota25_hyryder_neodrive_at_economy",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "veh_toyota25_hyryder_neodrive_mt_economy",
+      "grade": "A",
+      "admission": "candidate",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "verma-lfp-40kwh-cam",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Recomputed from original PDF"
+    },
+    {
+      "id": "verma-lfp-40kwh-gwp",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Recomputed from original PDF"
+    },
+    {
+      "id": "verma-lfp-bom-cell-aluminium",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-carbon-black",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-cathode-active-material",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-copper",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-dimethyl-carbonate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-ethylene-carbonate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-graphite",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-lipf6",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-pet",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-polyethylene",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-polypropylene",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-cell-pvdf-binder",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-module-aluminium",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-module-copper",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-module-electronics",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-module-insulation",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-module-polyethylene",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-pack-aluminium",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-pack-coolant",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-pack-copper",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-pack-electronics",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-pack-insulation",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-bom-pack-steel",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-calcination-diammonium-phosphate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-calcination-electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-calcination-iron-oxide",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-calcination-lithium-carbonate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-calcination-natural-gas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-cam-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-lfp-gwp",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-lfp-recycled-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-40kwh-calcination-kwh",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Recomputed from original PDF"
+    },
+    {
+      "id": "verma-nmc532-40kwh-cam",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Recomputed from original PDF"
+    },
+    {
+      "id": "verma-nmc532-40kwh-gwp",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Recomputed from original PDF"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-aluminium",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-carbon-black",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-cathode-active-material",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-copper",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-dimethyl-carbonate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-ethylene-carbonate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-graphite",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-lipf6",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-pet",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-polyethylene",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-polypropylene",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-cell-pvdf-binder",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-module-aluminium",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-module-copper",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-module-electronics",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-module-insulation",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-module-polyethylene",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-pack-aluminium",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-pack-coolant",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-pack-copper",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-pack-electronics",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "verma-nmc532-bom-pack-insulation",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-bom-pack-steel",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-calcination-electricity",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-calcination-lithium-carbonate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-calcination-nmc-precursor",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-calcination-noncombustion-process-co2",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-cam-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-gwp",
+      "grade": "B",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-precursor-ammonium-hydroxide",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-precursor-cobalt-sulfate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-precursor-manganese-sulfate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-precursor-natural-gas",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-precursor-nickel-sulfate",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-precursor-sodium-hydroxide",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-precursor-water-consumption",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "verma-nmc532-recycled-gwp",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsi-pm10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsi-pm25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsii-pm10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsii-pm25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsiii-pm10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsiii-pm25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsiv-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF table matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsiv-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsvi-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-bus-bsvi-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsi-pm10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsi-pm25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsii-pm10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsii-pm25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsiii-pm10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsiii-pm25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsiv-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsiv-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsvi-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-cstep-truck-bsvi-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-dai-binder-pvdf-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-binder-pvdf-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-cell-production-subprocess-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-cell-production-subprocess-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-coolant-glycol-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-coolant-glycol-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-copper-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-copper-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-dmc-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-dmc-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-ec-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-ec-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-electronic-parts-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-electronic-parts-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-graphite-carbon-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-graphite-carbon-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-lipf6-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-lipf6-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-nmc111-battery-pack-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-nmc111-battery-pack-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-nmc111-powder-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-nmc111-powder-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-nmp-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-nmp-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-pe-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-pe-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-pet-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-pet-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-pp-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-pp-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-steel-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-steel-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-thermal-insulation-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-thermal-insulation-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-wrought-aluminum-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-dai-wrought-aluminum-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source text matched; screenshot unavailable"
+    },
+    {
+      "id": "waterpm-doe-fuel-cng",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF figure matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-diesel",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF figure matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-e85",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-gasoline-e0",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-gasoline-e10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF figure matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-h2-via-centralized-ng-smr",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-h2-via-centralized-ng-smr-and-ccs",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-h2-via-centralized-wind-electrolysis",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-h2-via-distributed-ng-smr",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-h2-via-distributed-solar-electrolysis",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-h2-via-distributed-us-grid-electrolysis",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-solar-electricity",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-fuel-us-grid-electricity",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-doe-service-bev210-solar",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-bev210-us-grid",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-cng-icev",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-diesel-icev",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-fcev-centralized-ng-smr",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-fcev-centralized-ng-smr-and-ccs",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-fcev-centralized-wind-electrolysis",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-fcev-distributed-ng-smr",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-fcev-distributed-solar-electrolysis",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-fcev-distributed-us-grid-electrolysis",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-gasoline-icev-e10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-doe-service-gasoline-icev-e85",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original PDF matched - grade C recommended"
+    },
+    {
+      "id": "waterpm-hossain-eastern-25to10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-hossain-eastern-sub25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-hossain-northeastern-25to10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-hossain-northeastern-sub25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-hossain-northern-25to10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-hossain-northern-sub25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-hossain-southern-25to10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-hossain-southern-sub25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-hossain-western-25to10",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-hossain-western-sub25",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Numerical match in source mirror"
+    },
+    {
+      "id": "waterpm-irena-biomass-dry",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-biomass-recirculating",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-biomass-recirculating-new-in-2030",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-coal-dry",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-coal-once-through",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-coal-recirculating",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-coal-recirculating-existing-after-2030-upgrade",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-coal-recirculating-new-in-2030",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-csp-dry",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-csp-recirculating",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-gas-dry",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-gas-recirculating",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-geothermal-recirculating",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-nuclear-once-through",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-nuclear-recirculating",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-oil-dry",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-oil-recirculating",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-irena-solar-pv-washing",
+      "grade": "C",
+      "admission": "candidate",
+      "auditStatus": "Source value matched; team approval pending"
+    },
+    {
+      "id": "waterpm-itf-12-m-ac-bus-diesel-ice-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-12-m-ac-bus-diesel-ice-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-12-m-ac-bus-diesel-ice-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-12-m-ac-intercity-bus-diesel-ice-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-12-m-ac-intercity-bus-diesel-ice-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-12-m-ac-intercity-bus-diesel-ice-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-12-m-non-ac-bus-diesel-ice-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-12-m-non-ac-bus-diesel-ice-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-12-m-non-ac-bus-diesel-ice-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-9-m-ac-bus-diesel-ice-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-9-m-ac-bus-diesel-ice-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-9-m-ac-bus-diesel-ice-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-9-m-non-ac-bus-diesel-ice-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-9-m-non-ac-bus-diesel-ice-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-9-m-non-ac-bus-diesel-ice-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-private-car-petrol-ice-bev-ips",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-private-car-petrol-ice-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-private-car-petrol-ice-bs-vi-ice",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-private-motorcycle-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-private-motorcycle-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-private-motorcycle-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-private-scooter-petrol-ice-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-private-scooter-petrol-ice-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-private-scooter-petrol-ice-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-shared-car-diesel-ice-bev-ips",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-shared-car-diesel-ice-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-shared-car-diesel-ice-bs-vi-ice",
+      "grade": "B",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-shared-motorcycle-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-shared-motorcycle-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-shared-motorcycle-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-shared-scooter-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-shared-scooter-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-shared-scooter-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-three-wheeler-diesel-ice-bev-ips",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-three-wheeler-diesel-ice-bev-ips-exposure-adjusted",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-itf-three-wheeler-diesel-ice-bs-vi-ice",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Source value verified; grade recommended"
+    },
+    {
+      "id": "waterpm-mc-lfp-battery-management-system-pm",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-mc-lfp-battery-management-system-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-mc-lfp-cell-pm",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-mc-lfp-cell-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-mc-lfp-cooling-system-pm",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-mc-lfp-cooling-system-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-mc-lfp-packaging-pm",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-mc-lfp-packaging-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-mc-lfp-total-modeled-lfp-pack-pm",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-mc-lfp-total-modeled-lfp-pack-water",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-sadhukhan-canada-pm",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-canada-water",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-china-pm",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-china-water",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-india-pm",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-india-water",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-indonesia-pm",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-indonesia-water",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-mexico-pm",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-mexico-water",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-russia-pm",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-russia-water",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-turkey-pm",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-sadhukhan-turkey-water",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Independent verification pending"
+    },
+    {
+      "id": "waterpm-tunnel-hdv-pm10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-tunnel-hdv-pm25",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-tunnel-hdv-pm25to10",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Numerical source match"
+    },
+    {
+      "id": "waterpm-verma-lfp-cathode-active-material-production",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "waterpm-verma-lfp-cell-module-pack-production",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Numerical match; source interpretation conflict"
+    },
+    {
+      "id": "waterpm-verma-nmc532-cathode-active-material-production",
+      "grade": "C",
+      "admission": "reference-only",
+      "auditStatus": "Original uploaded PDF matched"
+    },
+    {
+      "id": "waterpm-verma-nmc532-cell-module-pack-production",
+      "grade": "D",
+      "admission": "blocked",
+      "auditStatus": "Numerical match; source interpretation conflict"
+    }
+  ]
+}
