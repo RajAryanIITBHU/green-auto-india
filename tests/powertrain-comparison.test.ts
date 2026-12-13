@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {crossing,cumulativeImpact,sumKnown} from '../src/analytics/powertrain-comparison.ts';
+test('same-study crossing uses nonzero pre-use intercepts',()=>{const a={production:13267.89+2999.58,use:23477.86},b={production:4805.74+1307.15,use:32186.17};const d=crossing(a,b,150000)!;assert.ok(d>150000&&d<180000);assert.ok(Math.abs(cumulativeImpact(a,d,150000)!-cumulativeImpact(b,d,150000)!)<1e-8)});
+test('missing stage stays missing',()=>{assert.equal(crossing({production:1,use:2},{production:null,use:2},150000),null);assert.equal(sumKnown(1,null),null);assert.equal(cumulativeImpact({production:null,use:5},10,100),null)});
+test('parallel and invalid inputs return no crossing',()=>{assert.equal(crossing({production:1,use:2},{production:2,use:2},100),null);assert.equal(cumulativeImpact({production:1,use:2},-1,100),null)});
