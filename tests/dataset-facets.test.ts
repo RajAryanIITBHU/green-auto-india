@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {matchesFacets,facetOptions,type FacetRow} from '../src/analytics/dataset-facets.ts';
+const row=(id:string,workstream:string,geo:string,grade:string,admission:string):FacetRow=>({record:{id,revisionId:id+':1',name:id,category:'test',admission},workstream,geo,grade,year:'2024',indicator:'GWP',provenance:'Observed',boundary:'A3',review:'Pending',source:'test'});
+const rows=[row('a','Battery','India','A','candidate'),row('b','Battery','China','B','reference-only'),row('c','Steel','India','D','blocked'),row('d','Battery','India','B','candidate')];
+test('facets hide incompatible choices and count matching records',()=>{const f=facetOptions(rows,new URLSearchParams('workstream=Battery'),'all','','geo');assert.deepEqual(f.options,['China','India']);assert.equal(f.counts.get('India'),2);assert.equal(f.counts.get('China'),1);const g=facetOptions(rows,new URLSearchParams('workstream=Steel'),'all','','grade');assert.deepEqual(g.options,['D']);});
+test('own selection does not restrict alternatives',()=>{const f=facetOptions(rows,new URLSearchParams('workstream=Battery&geo=India'),'all','','geo');assert.deepEqual(f.options,['China','India']);assert.equal(f.selected,'India');});
+test('eligibility tab and text search constrain facet options',()=>{assert.deepEqual(facetOptions(rows,new URLSearchParams(),'candidate','','geo').options,['India']);assert.deepEqual(facetOptions(rows,new URLSearchParams(),'all','Steel','grade').options,['D']);});
+test('incompatible deep link remains removable without inventing matches',()=>{const p=new URLSearchParams('workstream=Steel&geo=China');assert.equal(rows.filter(r=>matchesFacets(r,p,'all','')).length,0);const f=facetOptions(rows,p,'all','','geo');assert.equal(f.selected,'China');assert.equal(f.counts.get('China'),0);assert.equal(f.counts.get('India'),1);});
